@@ -12,10 +12,11 @@
 
 Watch the complete project demonstration on YouTube:
 
-[![Rescue Rover — Project Demonstration]([https://img.youtube.com/vi/LHzCNXIlVcA/maxresdefault.jpg)](https://youtu.be/LHzCNXIlVcA](https://youtu.be/LHzCNXIlVcA?si=vNaTRsNpDECGYUDP))
+[![Rescue Rover — Project Demonstration](https://img.youtube.com/vi/LHzCNXIlVcA/maxresdefault.jpg)](https://youtu.be/LHzCNXIlVcA)
 
 **[▶ Watch the Full Video on YouTube](https://youtu.be/LHzCNXIlVcA)**
 
+This video demonstrates the project in action, showcasing its implementation, simulation environment, and engineering workflow.
 This video demonstrates the project in action, showcasing its implementation, simulation environment, and engineering workflow.
 ---
 This project focuses on developing and simulating a four-wheel skid-steer mobile robot using ROS 2 and Gazebo.
