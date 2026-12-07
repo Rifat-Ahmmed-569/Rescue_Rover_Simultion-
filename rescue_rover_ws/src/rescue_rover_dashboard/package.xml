@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>rescue_rover_dashboard</name>
+  <version>0.1.0</version>
+  <description>Localhost camera dashboard for the Rescue Rover simulation.</description>
+  <maintainer email="maintainer@todo.todo">Rescue Rover Project Maintainer</maintainer>
+  <license>TODO: choose and add a project license</license>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

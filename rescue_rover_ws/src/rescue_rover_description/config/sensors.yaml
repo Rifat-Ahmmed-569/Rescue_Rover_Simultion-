@@ -1,0 +1,44 @@
+# Sensor configuration reference. Read by urdf/rescue_rover.gazebo.xacro (simulation only).
+# Mounting frames are joints in config/joints.yaml; this file holds what the simulated sensors report.
+#
+# source of each value
+#   datasheet    manufacturer document
+#   specified    given in the project brief
+#   provisional  a working value that is NOT a property of the real sensor yet
+#   missing      0 means 'not set'
+
+lidar:
+  model: SLAMTEC RPLIDAR A1M8
+  frame: lidar_link
+  topic: scan                      # specified
+  update_rate_hz: 5.5              # datasheet: typical scan rate (range 1 to 10 Hz); also specified
+  samples: 360                     # specified; datasheet: angular resolution <= 1 deg at 5.5 Hz
+  min_angle_rad: -3.141592653589793
+  max_angle_rad: 3.12413936106985  # 359 deg span in 1 deg steps, so 0 and 360 deg are not both sampled
+  range_min_m: 0.15                # datasheet
+  range_max_m: 12.0                # datasheet
+  noise_stddev_m: 0.01             # provisional: the brief asks for Gaussian noise but gives no value
+  # datasheet facts that Gazebo cannot take as they are: range resolution < 0.5 mm below 1.5 m and
+  # < 1 % of the distance beyond; scan-field flatness +/- 1.5 deg; sample rate >= 8000 per second.
+
+camera:
+  model: not confirmed             # the first project brief names a FIFINE K420 as a placeholder
+  frame: camera_link
+  optical_frame: camera_optical_frame
+  topic: camera/image_raw          # specified
+  info_topic: camera/camera_info   # specified
+  update_rate_hz: 30.0             # provisional working simulation value; not a verified camera specification
+  horizontal_fov_rad: 1.0471975511965976  # provisional 60 degree horizontal FOV
+  image_width: 640                 # provisional working image width
+  image_height: 480                # provisional working image height
+  # If the camera is the FIFINE K420, the maker publishes 2560 x 1440 at 30 fps and a 108 deg field of view
+  # without saying whether that is horizontal or diagonal. Measure it, then set the three values above or pass
+  # camera_hfov:=<rad> camera_width:=<px> camera_height:=<px> to the launch file.
+
+imu:
+  model: not confirmed             # the CAD carries a magnetometer module here and a GY-521 (MPU6050) on the Vero board
+  frame: imu_link
+  topic: imu                       # specified
+  update_rate_hz: 100.0            # specified
+  # no noise model: none was specified and the device is not identified
+  mpu6050_position_in_base_link_m: [-0.0035, -0.014, 0.0663]   # cad: centre of the GY-521 block, for reference

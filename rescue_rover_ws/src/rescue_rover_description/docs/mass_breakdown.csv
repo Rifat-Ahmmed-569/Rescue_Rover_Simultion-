@@ -1,0 +1,424 @@
+link,component,occurrence,body,mass_g,category,tier,basis,volume_cm3,com_x_mm,com_y_mm,com_z_mm
+base_link,base_plate,base_plate:4,base_plate_216x164,136.967,printed,estimate,"PETG print: skin + 20 % infill model",168.2296,-0.24,0.00,47.50
+base_link,deck_post,deck_post:10,r04_deck_post,5.758,printed,estimate,"PETG print: skin + 20 % infill model",6.1744,-101.00,-72.00,86.00
+base_link,pcb_standoff,pcb_standoff:14,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,-90.00,-75.00,68.00
+base_link,top_deck,top_deck:4,top_deck,114.065,printed,estimate,"PETG print: skin + 20 % infill model",143.1216,8.93,-0.05,124.50
+base_link,front_bumper,front_bumper:4,front_bumper_nose,29.160,printed,estimate,"PETG print: skin + 20 % infill model",27.6317,114.13,-0.00,39.26
+base_link,rear_bumper,rear_bumper:4,rear_bumper,30.575,printed,estimate,"PETG print: skin + 20 % infill model",30.5551,-111.28,0.00,40.00
+base_link,control_panel,control_panel:4,control_panel,36.022,printed,estimate,"PETG print: skin + 20 % infill model",41.8442,-104.25,0.82,83.83
+base_link,lipo_3s_placeholder,lipo_3s_placeholder:4,3s_lipo_envelope_param,185.000,bought,placeholder,"3S LiPo: pack not identified",120.9600,0.00,-36.00,69.00
+base_link,electronics_tray,electronics_tray:4,insulating_carrier,108.646,printed,estimate,"PETG print: skin + 20 % infill model",101.1215,-0.66,-0.27,88.56
+base_link,vero_board_160x100,vero_board_160x100:4,prototyping_board_mechanical_blank,47.360,bought,estimate,"prototyping board blank: volume x 1.85 g/cm3",25.6000,0.00,0.00,95.80
+base_link,raspberry_pi_5,raspberry_pi_5:4,body1,0.322,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.1044,48.15,-18.80,103.98
+base_link,raspberry_pi_5,raspberry_pi_5:4,body2,0.003,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0011,82.50,-14.00,103.55
+base_link,raspberry_pi_5,raspberry_pi_5:4,body3,0.178,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0578,82.50,-14.03,104.29
+base_link,raspberry_pi_5,raspberry_pi_5:4,body4,0.129,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0420,81.74,-6.00,105.12
+base_link,raspberry_pi_5,raspberry_pi_5:4,body5,0.044,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0143,48.15,-35.25,104.28
+base_link,raspberry_pi_5,raspberry_pi_5:4,body6,0.456,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.1480,48.17,-35.27,105.10
+base_link,raspberry_pi_5,raspberry_pi_5:4,body7,0.595,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.1931,48.15,-35.25,103.92
+base_link,raspberry_pi_5,raspberry_pi_5:4,body8,0.197,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0639,70.27,-49.50,105.09
+base_link,raspberry_pi_5,raspberry_pi_5:4,body9,0.121,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0394,69.69,-49.52,106.41
+base_link,raspberry_pi_5,raspberry_pi_5:4,body10,0.197,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0639,64.07,-49.50,105.09
+base_link,raspberry_pi_5,raspberry_pi_5:4,body11,0.121,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0394,63.49,-49.52,106.41
+base_link,raspberry_pi_5,raspberry_pi_5:4,body12,0.004,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0012,79.00,-34.50,103.45
+base_link,raspberry_pi_5,raspberry_pi_5:4,body13,0.081,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0264,79.00,-34.50,103.81
+base_link,raspberry_pi_5,raspberry_pi_5:4,body14,5.294,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",1.7182,92.34,-29.00,111.20
+base_link,raspberry_pi_5,raspberry_pi_5:4,body15,4.880,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",1.5839,93.48,-11.00,111.09
+base_link,raspberry_pi_5,raspberry_pi_5:4,40_way_gpio_header_body,1.994,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.6474,47.50,-5.50,104.61
+base_link,raspberry_pi_5,raspberry_pi_5:4,body17,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,69.09,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body18,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,66.55,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body19,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,64.01,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body20,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,61.47,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body21,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,58.93,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body22,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,56.39,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body23,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,53.85,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body24,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,51.31,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body25,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,48.77,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body26,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,46.23,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body27,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,43.69,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body28,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,41.15,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body29,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,38.61,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body30,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,36.07,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body31,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,33.53,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body32,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,30.99,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body33,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,28.45,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body34,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,25.91,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body35,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,23.37,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body36,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,71.63,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body37,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,69.09,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body38,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,66.55,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body39,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,64.01,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body40,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,61.47,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body41,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,58.93,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body42,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,56.39,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body43,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,53.85,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body44,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,51.31,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body45,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,48.77,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body46,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,46.23,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body47,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,43.69,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body48,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,41.15,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body49,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,38.61,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body50,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,36.07,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body51,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,33.53,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body52,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,30.99,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body53,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,28.45,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body54,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,25.91,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body55,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,23.37,-4.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body56,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,71.63,-6.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body57,0.199,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0647,76.50,-48.50,104.61
+base_link,raspberry_pi_5,raspberry_pi_5:4,body58,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,75.23,-47.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body59,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,77.77,-49.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body60,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,77.77,-47.23,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body61,0.013,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0042,75.23,-49.77,106.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body62,0.123,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0401,27.30,-15.30,104.70
+base_link,raspberry_pi_5,raspberry_pi_5:4,body63,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-44.18,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body64,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-45.20,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body65,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-46.22,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body66,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-47.24,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body67,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-48.26,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body68,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-49.28,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body69,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-50.30,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body70,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0004,96.89,-51.32,112.83
+base_link,raspberry_pi_5,raspberry_pi_5:4,body71,10.098,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",3.2777,90.49,-47.75,110.05
+base_link,raspberry_pi_5,raspberry_pi_5:4,body72,0.657,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.2132,91.79,-47.75,111.80
+base_link,raspberry_pi_5,raspberry_pi_5:4,body73,0.437,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.1420,73.50,-22.90,104.04
+base_link,raspberry_pi_5,raspberry_pi_5:4,body74,0.001,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0003,73.50,-22.76,104.52
+base_link,raspberry_pi_5,raspberry_pi_5:4,body75,0.161,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0522,18.07,-28.00,105.09
+base_link,raspberry_pi_5,raspberry_pi_5:4,body76,0.101,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0329,17.52,-28.02,106.40
+base_link,raspberry_pi_5,raspberry_pi_5:4,body77,0.211,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0686,26.20,-53.90,104.94
+base_link,raspberry_pi_5,raspberry_pi_5:4,body78,0.129,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0420,26.20,-55.63,105.15
+base_link,raspberry_pi_5,raspberry_pi_5:4,body79,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.12,-34.49,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body80,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.12,-28.99,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body81,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.12,-31.19,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body82,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.12,-33.39,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body83,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.12,-26.79,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body84,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0005,21.02,-32.29,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body85,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0005,21.02,-30.09,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body86,0.002,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0006,21.20,-27.89,101.66
+base_link,raspberry_pi_5,raspberry_pi_5:4,body87,0.146,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0474,23.92,-29.79,101.71
+base_link,raspberry_pi_5,raspberry_pi_5:4,body88,0.064,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",0.0207,23.40,-30.17,100.79
+base_link,raspberry_pi_5,raspberry_pi_5:4,raspberry_pi_5_substrate_exact_mounting_register,18.463,bought,estimate,"Raspberry Pi 5 board: commonly quoted mass, no official figure, not weighed",5.9927,57.46,-29.93,102.67
+base_link,pi_active_cooler,pi_active_cooler:4,cooler_external_cold_plate,20.000,bought,estimate,"Raspberry Pi Active Cooler: assumed, not weighed",9.3719,49.04,-26.90,110.51
+base_link,battery_cassette_base,battery_cassette_base:4,battery_cassette_base,73.789,printed,estimate,"PETG print: skin + 20 % infill model",58.1013,-0.19,2.46,52.32
+base_link,power_bank_placeholder,power_bank_placeholder:4,trial_bank_case_ports_intentionally_unspecified,400.000,bought,placeholder,"20 Ah USB power bank: model not identified",248.2000,-0.00,27.00,67.50
+base_link,lipo_sled,lipo_sled:4,lipo_slide,20.952,printed,estimate,"PETG print: skin + 20 % infill model",16.4978,1.78,-36.91,53.29
+base_link,lipo_pad_and_straps,lipo_pad_and_straps:4,nonconductive_pad,0.864,soft,estimate,"foam pad",2.1600,0.00,-36.00,54.75
+base_link,lipo_pad_and_straps,lipo_pad_and_straps:4,removable_webbing_38,1.258,soft,estimate,"webbing strap",1.3980,-38.00,-36.00,68.05
+base_link,lipo_pad_and_straps,lipo_pad_and_straps:4,removable_webbing_38_2,1.258,soft,estimate,"webbing strap",1.3980,38.00,-36.00,68.05
+base_link,lipo_pad_and_straps,lipo_pad_and_straps:4,lipo_releasable_front_keeper_return,0.154,soft,estimate,"webbing strap",0.1715,84.00,-36.00,52.70
+base_link,power_bank_sled,power_bank_sled:4,usb_bank_slide,38.037,printed,estimate,"PETG print: skin + 20 % infill model",29.9504,1.93,27.00,53.29
+base_link,power_bank_pad_and_straps,power_bank_pad_and_straps:4,nonconductive_pad,1.986,soft,estimate,"foam pad",4.9640,0.00,27.00,54.75
+base_link,power_bank_pad_and_straps,power_bank_pad_and_straps:4,removable_webbing_38,1.780,soft,estimate,"webbing strap",1.9780,-38.00,27.00,66.55
+base_link,power_bank_pad_and_straps,power_bank_pad_and_straps:4,removable_webbing_38_2,1.780,soft,estimate,"webbing strap",1.9780,38.00,27.00,66.55
+base_link,power_bank_pad_and_straps,power_bank_pad_and_straps:4,usb_bank_releasable_front_keeper_return,0.154,soft,estimate,"webbing strap",0.1715,84.00,27.00,52.70
+base_link,pi_carrier_guides,pi_carrier_guides:4,starboard_guide_foot,6.074,printed,estimate,"PETG print: skin + 20 % infill model",6.4331,44.35,-64.06,94.58
+base_link,pi_carrier_guides,pi_carrier_guides:4,port_guide_foot,6.561,printed,estimate,"PETG print: skin + 20 % infill model",7.0680,43.92,64.22,95.18
+base_link,pi_carrier,pi_carrier:4,front_extracting_carrier,16.375,printed,estimate,"PETG print: skin + 20 % infill model",12.8939,59.59,-6.15,99.01
+base_link,mg90s_servo_tilt,mg90s_servo_tilt:5,mg90s_case,13.290,bought,datasheet,"TowerPro MG90S datasheet",7.6288,80.00,77.62,152.46
+base_link,mg90s_servo_tilt,mg90s_servo_tilt:5,output_shaft_spline,0.110,bought,datasheet,"TowerPro MG90S datasheet",0.0633,80.00,60.75,157.50
+base_link,tilt_cheek_drive,tilt_cheek_drive:1,tilt_cheek_drive,7.247,printed,estimate,"PETG print: skin + 20 % infill model",6.8148,80.00,65.92,142.23
+base_link,tilt_cheek_idle,tilt_cheek_idle:1,tilt_cheek_idle,9.596,printed,estimate,"PETG print: skin + 20 % infill model",11.3821,80.00,-67.28,144.20
+base_link,bearing_608zz,bearing_608zz:1,bearing_608zz_8x22x7,12.000,bought,datasheet,"608ZZ catalogue mass (NSK lists 12.2 g)",2.3091,80.00,-70.50,157.50
+base_link,lidar_riser,lidar_riser:1,lidar_riser,45.317,printed,estimate,"PETG print: skin + 20 % infill model",51.7572,-6.75,0.03,145.95
+base_link,vero_front_gate,vero_front_gate:1,vero_front_gate,1.470,printed,estimate,"PETG print: skin + 20 % infill model",1.1908,90.26,0.00,93.77
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:1,gearbox_placeholder,14.000,bought,placeholder,"16GA gearmotor not identified",2.6138,70.00,70.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:1,motor_can_placeholder,18.000,bought,placeholder,"16GA gearmotor not identified",4.9260,70.00,51.75,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:1,encoder_envelope_optional,3.000,bought,placeholder,"16GA gearmotor not identified",2.5447,70.00,34.50,32.50
+base_link,motor_bracket,motor_bracket:1,motor_bracket,13.632,printed,estimate,"PETG print: skin + 20 % infill model",18.0971,70.00,60.74,34.09
+base_link,wheel_fender_a,wheel_fender_a:1,wheel_fender_a,10.392,printed,estimate,"PETG print: skin + 20 % infill model",8.4311,59.20,91.73,60.18
+base_link,wheel_fender_b,wheel_fender_b:1,wheel_fender_b,10.392,printed,estimate,"PETG print: skin + 20 % infill model",8.4311,59.20,-91.73,60.18
+base_link,side_shear_panel,side_shear_panel:1,side_shear_panel,18.930,printed,estimate,"PETG print: skin + 20 % infill model",17.2553,0.00,80.79,90.74
+base_link,camera_cable_anchor,camera_cable_anchor:1,camera_cable_anchor,1.558,printed,estimate,"PETG print: skin + 20 % infill model",1.2269,43.00,-3.16,131.67
+base_link,electronics_placeholders,electronics_placeholders:1,stm32_black_pill_placeholder,8.000,bought,estimate,"Black Pill with sockets",17.5718,-14.60,15.40,104.60
+base_link,electronics_placeholders,electronics_placeholders:1,tb6612fng_driver_a_placeholder,4.000,bought,estimate,"TB6612FNG breakout with headers",5.4633,-65.75,37.25,103.10
+base_link,electronics_placeholders,electronics_placeholders:1,tb6612fng_driver_b_placeholder,4.000,bought,estimate,"TB6612FNG breakout with headers",5.4633,-65.75,15.75,103.10
+base_link,electronics_placeholders,electronics_placeholders:1,buck_converter_10a_placeholder,60.000,bought,placeholder,"10 A buck module: not identified",67.3200,-48.00,-21.50,107.60
+base_link,electronics_placeholders,electronics_placeholders:1,xt60_connector_placeholder,8.000,bought,estimate,"XT60 pair",2.0480,-8.00,-42.00,104.60
+base_link,electronics_placeholders,electronics_placeholders:1,fuse_holder_ato_placeholder,6.000,bought,estimate,"blade fuse and holder",3.5200,-6.00,-32.00,107.60
+base_link,electronics_placeholders,electronics_placeholders:1,imu_gy521_placeholder,3.000,bought,estimate,"GY-521 MPU6050 breakout",0.5376,-3.50,-14.00,98.80
+base_link,electronics_placeholders,electronics_placeholders:1,master_switch_12mm_placeholder,8.000,bought,estimate,"12 mm latching switch",3.7569,-97.28,-35.00,66.00
+base_link,electronics_placeholders,electronics_placeholders:1,start_button_12mm_placeholder,8.000,bought,estimate,"12 mm push button",3.7569,-97.28,35.00,66.00
+base_link,electronics_placeholders,electronics_placeholders:1,mode_selector_16mm_placeholder,12.000,bought,estimate,"16 mm selector",6.6299,-98.78,35.00,95.00
+base_link,electronics_placeholders,electronics_placeholders:1,estop_22mm_placeholder,35.000,bought,estimate,"22 mm short-body E-stop",36.2106,-104.40,0.00,78.00
+base_link,electronics_placeholders,electronics_placeholders:1,status_led_5mm_placeholder,1.000,bought,estimate,"5 mm LED with bezel",0.3165,-104.56,0.00,104.00
+base_link,electronics_placeholders,electronics_placeholders:1,headlight_led_left_placeholder,1.500,bought,estimate,"10 mm LED",0.8639,124.50,14.00,37.00
+base_link,electronics_placeholders,electronics_placeholders:1,headlight_led_right_placeholder,1.500,bought,estimate,"10 mm LED",0.8639,124.50,-14.00,37.00
+base_link,electronics_placeholders,electronics_placeholders:1,taillight_led_left_placeholder,1.500,bought,estimate,"10 mm LED",0.7854,-117.00,30.00,37.00
+base_link,electronics_placeholders,electronics_placeholders:1,taillight_led_right_placeholder,1.500,bought,estimate,"10 mm LED",0.7854,-117.00,-30.00,37.00
+base_link,electronics_placeholders,electronics_placeholders:1,marker_led_left_front_placeholder,0.500,bought,estimate,"5 mm LED",0.1865,18.00,80.75,72.00
+base_link,electronics_placeholders,electronics_placeholders:1,marker_led_left_rear_placeholder,0.500,bought,estimate,"5 mm LED",0.1865,-18.00,80.75,72.00
+base_link,electronics_placeholders,electronics_placeholders:1,marker_led_right_front_placeholder,0.500,bought,estimate,"5 mm LED",0.1865,18.00,-80.75,72.00
+base_link,electronics_placeholders,electronics_placeholders:1,marker_led_right_rear_placeholder,0.500,bought,estimate,"5 mm LED",0.1865,-18.00,-80.75,72.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_bottom_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,101.00,72.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_bottom_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,101.00,72.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_top_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,101.00,72.00,125.37
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_top_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,101.00,72.00,119.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_bottom_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,101.00,-72.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_bottom_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,101.00,-72.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_top_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,101.00,-72.00,125.37
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_top_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,101.00,-72.00,119.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_bottom_3,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-101.00,72.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_bottom_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-101.00,72.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_top_3,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-101.00,72.00,125.37
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_top_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-101.00,72.00,119.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_bottom_4,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-101.00,-72.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_bottom_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-101.00,-72.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_post_top_4,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-101.00,-72.00,125.37
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_post_top_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-101.00,-72.00,119.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-90.00,75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-90.00,75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-90.00,75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-90.00,75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-90.00,-75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-90.00,-75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-90.00,-75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-90.00,-75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_3,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,0.00,75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,0.00,75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,0.00,75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,0.00,75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_4,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,0.00,-75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,0.00,-75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,0.00,-75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,0.00,-75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_5,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,90.00,75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_5,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,90.00,75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_5,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,90.00,75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_5,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,90.00,75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_standoff_bottom_6,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,90.00,-75.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_standoff_bottom_6,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,90.00,-75.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tray_6,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,90.00,-75.00,88.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tray_6,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,90.00,-75.00,83.15
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_1,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,90.00,65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,90.00,65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_2,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,50.00,65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,50.00,65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_3,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,90.00,51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,90.00,51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_4,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,50.00,51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,50.00,51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_5,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,50.00,-65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_5,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,50.00,-65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_6,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,90.00,-65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_6,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,90.00,-65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_7,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,50.00,-51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_7,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,50.00,-51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_8,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,90.00,-51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_8,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,90.00,-51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_9,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-50.00,65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_9,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-50.00,65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_10,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-90.00,65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_10,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-90.00,65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_11,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-50.00,51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_11,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-50.00,51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_12,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-90.00,51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_12,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-90.00,51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_13,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-90.00,-65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_13,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-90.00,-65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_14,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-50.00,-65.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_14,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-50.00,-65.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_15,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-90.00,-51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_15,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-90.00,-51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x6_shcs_bracket_16,0.871,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1109,-50.00,-51.00,42.11
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bracket_16,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-50.00,-51.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_1,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,82.03,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,83.15,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_2,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,57.98,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,56.85,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_3,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,82.03,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,83.15,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_4,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,57.98,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,56.85,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_5,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-57.98,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_5,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-56.85,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_6,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-82.03,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_6,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-83.15,70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_7,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-57.98,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_7,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-56.85,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_grub_motor_clamp_8,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-82.03,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_motor_clamp_8,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-83.15,-70.50,32.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,33.00,76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,33.00,76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,42.00,76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,42.00,76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,33.00,-76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,33.00,-76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,42.00,-76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,42.00,-76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_5,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-33.00,76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_5,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-33.00,76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_6,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-42.00,76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_6,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-42.00,76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_7,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-33.00,-76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_7,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-33.00,-76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_fender_8,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-42.00,-76.00,45.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_fender_8,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-42.00,-76.00,52.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_side_panel_bottom_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,20.00,78.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_bottom_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,20.00,78.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_side_panel_bottom_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-20.00,78.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_bottom_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-20.00,78.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_side_panel_bottom_3,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,20.00,-78.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_bottom_3,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,20.00,-78.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_side_panel_bottom_4,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-20.00,-78.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_bottom_4,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-20.00,-78.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_side_panel_top_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,20.00,70.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_top_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,20.00,70.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_side_panel_top_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-20.00,70.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_top_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-20.00,70.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_side_panel_top_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,20.00,-70.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_top_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,20.00,-70.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_side_panel_top_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-20.00,-70.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_side_panel_top_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-20.00,-70.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_rear_panel_bottom_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-96.00,40.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_rear_panel_bottom_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-96.00,40.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_rear_panel_bottom_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,-96.00,-40.00,46.63
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_rear_panel_bottom_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,-96.00,-40.00,52.85
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_rear_panel_top_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-102.00,38.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_rear_panel_top_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-102.00,38.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_rear_panel_top_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-102.00,-38.00,126.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_rear_panel_top_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-102.00,-38.00,120.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_bumper_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,102.00,30.00,40.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bumper_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,102.00,30.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_bumper_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,102.00,-30.00,40.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bumper_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,102.00,-30.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_bumper_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-102.00,60.00,40.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bumper_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-102.00,60.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_bumper_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-102.00,-60.00,40.84
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_bumper_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-102.00,-60.00,47.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tilt_cheek_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,63.00,60.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tilt_cheek_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,63.00,60.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tilt_cheek_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,97.00,60.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tilt_cheek_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,97.00,60.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tilt_cheek_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,63.00,-60.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tilt_cheek_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,63.00,-60.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_tilt_cheek_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,97.00,-60.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_tilt_cheek_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,97.00,-60.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_lidar_riser_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-40.00,46.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_lidar_riser_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-40.00,46.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_lidar_riser_2,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,26.00,46.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_lidar_riser_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,26.00,46.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_lidar_riser_3,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,-40.00,-46.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_lidar_riser_3,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-40.00,-46.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_lidar_riser_4,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,26.00,-46.00,130.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_lidar_riser_4,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,26.00,-46.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_cable_anchor_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,43.00,-10.50,129.16
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_cable_anchor_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,43.00,-10.50,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_magnetometer_1,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-104.00,58.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_magnetometer_2,0.187,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0220,-96.00,58.00,125.00
+base_link,fasteners_base_link,fasteners_base_link:1,m3x8_shcs_vero_gate_1,0.974,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1241,96.16,0.00,89.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3_insert_vero_gate_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,91.15,0.00,89.50
+base_link,fasteners_base_link,fasteners_base_link:1,m2x6_selftap_servo_tab_1,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,80.00,72.54,138.45
+base_link,fasteners_base_link,fasteners_base_link:1,m2x6_selftap_servo_tab_2,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,80.00,72.54,165.95
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5x6_pan_pi_board_1,0.425,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0542,18.50,-54.50,100.48
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5_nut_pi_board_1,0.225,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0287,18.50,-54.50,104.32
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5x6_pan_pi_board_2,0.425,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0542,18.50,-5.50,100.48
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5_nut_pi_board_2,0.225,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0287,18.50,-5.50,104.32
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5x6_pan_pi_board_3,0.425,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0542,76.50,-54.50,100.48
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5_nut_pi_board_3,0.225,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0287,76.50,-54.50,104.32
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5x6_pan_pi_board_4,0.425,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0542,76.50,-5.50,100.48
+base_link,fasteners_base_link,fasteners_base_link:1,m2p5_nut_pi_board_4,0.225,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0287,76.50,-5.50,104.32
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_pi_guide_1,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,25.00,63.00,91.57
+base_link,fasteners_base_link,fasteners_base_link:1,m3_nut_pi_guide_1,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,25.00,63.00,84.80
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_pi_guide_2,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,45.00,63.00,91.57
+base_link,fasteners_base_link,fasteners_base_link:1,m3_nut_pi_guide_2,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,45.00,63.00,84.80
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_pi_guide_3,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,25.00,-63.00,91.57
+base_link,fasteners_base_link,fasteners_base_link:1,m3_nut_pi_guide_3,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,25.00,-63.00,84.80
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_shcs_pi_guide_4,1.078,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1373,45.00,-63.00,91.57
+base_link,fasteners_base_link,fasteners_base_link:1,m3_nut_pi_guide_4,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,45.00,-63.00,84.80
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_lock_pi_carrier_1,1.026,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1307,67.00,67.55,104.50
+base_link,fasteners_base_link,fasteners_base_link:1,m3x10_lock_pi_carrier_2,1.026,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.1307,67.00,-67.55,104.50
+base_link,deck_post,deck_post:12,r04_deck_post,5.758,printed,estimate,"PETG print: skin + 20 % infill model",6.1744,-101.00,72.00,86.00
+base_link,deck_post,deck_post:14,r04_deck_post,5.758,printed,estimate,"PETG print: skin + 20 % infill model",6.1744,101.00,-72.00,86.00
+base_link,deck_post,deck_post:16,r04_deck_post,5.758,printed,estimate,"PETG print: skin + 20 % infill model",6.1744,101.00,72.00,86.00
+base_link,pcb_standoff,pcb_standoff:16,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,-90.00,75.00,68.00
+base_link,pcb_standoff,pcb_standoff:18,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,-0.00,-75.00,68.00
+base_link,pcb_standoff,pcb_standoff:20,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,-0.00,75.00,68.00
+base_link,pcb_standoff,pcb_standoff:22,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,90.00,-75.00,68.00
+base_link,pcb_standoff,pcb_standoff:24,r05_pcb_standoff,2.666,printed,estimate,"PETG print: skin + 20 % infill model",2.4674,90.00,75.00,68.00
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:2,gearbox_placeholder,14.000,bought,placeholder,"16GA gearmotor not identified",2.6138,70.00,-70.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:2,motor_can_placeholder,18.000,bought,placeholder,"16GA gearmotor not identified",4.9260,70.00,-51.75,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:2,encoder_envelope_optional,3.000,bought,placeholder,"16GA gearmotor not identified",2.5447,70.00,-34.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:3,gearbox_placeholder,14.000,bought,placeholder,"16GA gearmotor not identified",2.6138,-70.00,70.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:3,motor_can_placeholder,18.000,bought,placeholder,"16GA gearmotor not identified",4.9260,-70.00,51.75,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:3,encoder_envelope_optional,3.000,bought,placeholder,"16GA gearmotor not identified",2.5447,-70.00,34.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:4,gearbox_placeholder,14.000,bought,placeholder,"16GA gearmotor not identified",2.6138,-70.00,-70.50,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:4,motor_can_placeholder,18.000,bought,placeholder,"16GA gearmotor not identified",4.9260,-70.00,-51.75,32.50
+base_link,gearmotor_16ga_placeholder,gearmotor_16ga_placeholder:4,encoder_envelope_optional,3.000,bought,placeholder,"16GA gearmotor not identified",2.5447,-70.00,-34.50,32.50
+base_link,motor_bracket,motor_bracket:2,motor_bracket,13.632,printed,estimate,"PETG print: skin + 20 % infill model",18.0971,70.00,-60.74,34.09
+base_link,motor_bracket,motor_bracket:3,motor_bracket,13.632,printed,estimate,"PETG print: skin + 20 % infill model",18.0971,-70.00,60.74,34.09
+base_link,motor_bracket,motor_bracket:4,motor_bracket,13.632,printed,estimate,"PETG print: skin + 20 % infill model",18.0971,-70.00,-60.74,34.09
+base_link,wheel_fender_a,wheel_fender_a:2,wheel_fender_a,10.392,printed,estimate,"PETG print: skin + 20 % infill model",8.4311,-59.20,-91.73,60.18
+base_link,wheel_fender_b,wheel_fender_b:2,wheel_fender_b,10.392,printed,estimate,"PETG print: skin + 20 % infill model",8.4311,-59.20,91.73,60.18
+base_link,side_shear_panel,side_shear_panel:2,side_shear_panel,18.930,printed,estimate,"PETG print: skin + 20 % infill model",17.2553,-0.00,-80.79,90.74
+base_link,wiring_allowance,-,wiring_allowance,100.000,allowance,placeholder,"wiring harness allowance lumped at (0, 0, 80) mm",0.0000,0.00,0.00,80.00
+front_left_wheel_link,wheel_rim,wheel_rim:10,wheel_rim_onepiece,22.033,printed,estimate,"PETG print: skin + 20 % infill model",23.4792,70.00,96.86,32.47
+front_left_wheel_link,tpu_tire,tpu_tire:10,tpu_tire,19.439,printed,estimate,"TPU print: skin + 20 % infill model",25.8269,70.00,96.00,32.50
+front_left_wheel_link,motor_shaft_placeholder,motor_shaft_placeholder:1,output_shaft_placeholder,0.494,hardware,placeholder,"gearmotor shaft: motor not identified",0.0629,70.00,82.00,32.35
+front_left_wheel_link,wheel_hub_hardware,wheel_hub_hardware:1,m3x8_grub_hub_clamp,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,70.00,82.00,37.52
+front_left_wheel_link,wheel_hub_hardware,wheel_hub_hardware:1,m3_nut_hub_clamp,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,70.00,82.00,38.30
+front_right_wheel_link,wheel_rim,wheel_rim:12,wheel_rim_onepiece,22.033,printed,estimate,"PETG print: skin + 20 % infill model",23.4792,70.00,-96.86,32.47
+front_right_wheel_link,tpu_tire,tpu_tire:12,tpu_tire,19.439,printed,estimate,"TPU print: skin + 20 % infill model",25.8269,70.00,-96.00,32.50
+front_right_wheel_link,motor_shaft_placeholder,motor_shaft_placeholder:2,output_shaft_placeholder,0.494,hardware,placeholder,"gearmotor shaft: motor not identified",0.0629,70.00,-82.00,32.35
+front_right_wheel_link,wheel_hub_hardware,wheel_hub_hardware:2,m3x8_grub_hub_clamp,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,70.00,-82.00,37.52
+front_right_wheel_link,wheel_hub_hardware,wheel_hub_hardware:2,m3_nut_hub_clamp,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,70.00,-82.00,38.30
+rear_left_wheel_link,wheel_rim,wheel_rim:14,wheel_rim_onepiece,22.033,printed,estimate,"PETG print: skin + 20 % infill model",23.4792,-70.00,96.86,32.47
+rear_left_wheel_link,tpu_tire,tpu_tire:14,tpu_tire,19.439,printed,estimate,"TPU print: skin + 20 % infill model",25.8269,-70.00,96.00,32.50
+rear_left_wheel_link,motor_shaft_placeholder,motor_shaft_placeholder:3,output_shaft_placeholder,0.494,hardware,placeholder,"gearmotor shaft: motor not identified",0.0629,-70.00,82.00,32.35
+rear_left_wheel_link,wheel_hub_hardware,wheel_hub_hardware:3,m3x8_grub_hub_clamp,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-70.00,82.00,37.52
+rear_left_wheel_link,wheel_hub_hardware,wheel_hub_hardware:3,m3_nut_hub_clamp,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,-70.00,82.00,38.30
+rear_right_wheel_link,wheel_rim,wheel_rim:16,wheel_rim_onepiece,22.033,printed,estimate,"PETG print: skin + 20 % infill model",23.4792,-70.00,-96.86,32.47
+rear_right_wheel_link,tpu_tire,tpu_tire:16,tpu_tire,19.439,printed,estimate,"TPU print: skin + 20 % infill model",25.8269,-70.00,-96.00,32.50
+rear_right_wheel_link,motor_shaft_placeholder,motor_shaft_placeholder:4,output_shaft_placeholder,0.494,hardware,placeholder,"gearmotor shaft: motor not identified",0.0629,-70.00,-82.00,32.35
+rear_right_wheel_link,wheel_hub_hardware,wheel_hub_hardware:4,m3x8_grub_hub_clamp,0.412,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0525,-70.00,-82.00,37.52
+rear_right_wheel_link,wheel_hub_hardware,wheel_hub_hardware:4,m3_nut_hub_clamp,0.314,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0401,-70.00,-82.00,38.30
+lidar_link,a1m8_component172,a1m8_component172:4,body1,29.294,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",12.6679,-8.03,-0.13,181.58
+lidar_link,a1m8_6807_1,a1m8_6807_1:4,body1,12.487,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",5.3999,-0.00,0.00,182.50
+lidar_link,a1m8_component171,a1m8_component171:4,body1,22.297,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",9.6420,0.07,0.10,187.61
+lidar_link,a1m8_component158,a1m8_component158:4,body1,6.422,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",2.7770,0.22,0.01,190.00
+lidar_link,a1m8_component161,a1m8_component161:4,body1,1.639,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.7087,20.87,21.48,200.41
+lidar_link,a1m8_component168,a1m8_component168:4,body1,2.860,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",1.2367,-16.37,20.66,200.46
+lidar_link,a1m8_component170,a1m8_component170:4,body1,19.428,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",8.4016,0.20,-0.86,204.45
+lidar_link,a1m8_component159,a1m8_component159:4,body1,34.340,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",14.8496,-45.50,0.00,172.76
+lidar_link,a1m8_component154,a1m8_component154:4,body1,1.628,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.7039,-45.50,0.00,188.41
+lidar_link,a1m8_component151,a1m8_component151:4,body1,2.675,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",1.1567,-17.14,7.32,201.00
+lidar_link,a1m8_component162,a1m8_component162:4,body1,0.201,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0869,0.52,-29.00,187.28
+lidar_link,a1m8_component152,a1m8_component152:4,body1,1.761,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.7615,-6.21,0.00,188.50
+lidar_link,a1m8_component163,a1m8_component163:10,body1,1.070,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.4627,28.00,28.00,167.50
+lidar_link,a1m8_component155,a1m8_component155:4,body1,6.946,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",3.0038,-7.74,2.70,174.02
+lidar_link,a1m8_1_25_4pin_1,a1m8_1_25_4pin_1:4,body1,0.140,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0606,-24.66,2.75,172.35
+lidar_link,a1m8_component165,a1m8_component165:4,body1,0.087,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0374,-24.81,-8.70,172.41
+lidar_link,a1m8_1_25_2pin_2_1,a1m8_1_25_2pin_2_1:4,body1,0.058,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0250,-25.47,-20.64,172.31
+lidar_link,a1m8_1_25_2pin_1_1,a1m8_1_25_2pin_1_1:4,body1,0.062,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0267,-25.48,-16.65,172.29
+lidar_link,a1m8_component160,a1m8_component160:8,body1,0.044,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0188,6.80,-5.90,191.50
+lidar_link,a1m8_short_metal_version_2_1,a1m8_short_metal_version_2_1:4,body1,18.822,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",8.1394,-0.32,-0.01,198.41
+lidar_link,a1m8_component157,a1m8_component157:4,body1,1.059,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.4579,23.91,2.46,201.00
+lidar_link,a1m8_component156,a1m8_component156:4,body1,3.385,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",1.4636,-5.64,-11.04,200.72
+lidar_link,fasteners_lidar_link,fasteners_lidar_link:1,m2p5x10_pan_a1m8_foot_1,0.567,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0723,28.00,28.00,152.81
+lidar_link,fasteners_lidar_link,fasteners_lidar_link:1,m2p5x10_pan_a1m8_foot_2,0.567,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0723,28.00,-28.00,152.81
+lidar_link,fasteners_lidar_link,fasteners_lidar_link:1,m2p5x10_pan_a1m8_foot_3,0.567,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0723,-42.00,20.00,152.81
+lidar_link,fasteners_lidar_link,fasteners_lidar_link:1,m2p5x10_pan_a1m8_foot_4,0.567,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0723,-42.00,-20.00,152.81
+lidar_link,a1m8_component163,a1m8_component163:12,body1,1.070,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.4627,28.00,-28.00,167.50
+lidar_link,a1m8_component163,a1m8_component163:14,body1,1.070,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.4627,-42.00,-20.00,167.50
+lidar_link,a1m8_component163,a1m8_component163:16,body1,1.070,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.4627,-42.00,20.00,167.50
+lidar_link,a1m8_component160,a1m8_component160:10,body1,0.044,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0188,-8.51,-2.94,191.50
+lidar_link,a1m8_component160,a1m8_component160:12,body1,0.044,bought,datasheet,"SLAMTEC RPLIDAR A1M8 datasheet (LD108)",0.0188,1.71,8.84,191.50
+camera_tilt_link,camera_cradle,camera_cradle:5,camera_cradle,37.084,printed,estimate,"PETG print: skin + 20 % infill model",44.0306,76.60,-1.00,146.29
+camera_tilt_link,camera_cradle,camera_cradle:5,cradle_top_clamp,7.882,printed,estimate,"PETG print: skin + 20 % infill model",7.5364,63.23,0.00,175.24
+camera_tilt_link,mg90s_horn_tilt,mg90s_horn_tilt:5,mg90s_disc_horn,1.000,bought,estimate,"MG90S disc horn",0.6828,80.00,57.79,157.50
+camera_tilt_link,tilt_idle_axle,tilt_idle_axle:1,idle_axle_pin_8mm,8.681,hardware,estimate,"8 mm steel pin: volume x 7.85 g/cm3",1.1058,80.00,-66.00,157.50
+camera_tilt_link,tilt_idle_axle,tilt_idle_axle:1,axle_spacer,0.456,printed,estimate,"PETG print: skin + 20 % infill model",0.3589,80.00,-62.75,157.50
+camera_tilt_link,tilt_idle_axle,tilt_idle_axle:1,axle_retaining_collar,0.107,printed,estimate,"PETG print: skin + 20 % infill model",0.0844,80.00,-75.00,157.50
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m2x6_selftap_horn_1,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,87.00,57.54,157.50
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m2x6_selftap_horn_2,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,73.00,57.54,157.50
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m2x6_selftap_horn_3,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,80.00,57.54,164.50
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m2x6_selftap_horn_4,0.176,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0224,80.00,57.54,150.50
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m3x8_button_cradle_clamp_1,0.745,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0949,57.75,46.75,173.69
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m3_insert_cradle_clamp_1,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,57.75,46.75,170.40
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m3x8_button_cradle_clamp_2,0.745,hardware,estimate,"steel fastener: modelled volume x 7.85 g/cm3",0.0949,57.75,-46.75,173.69
+camera_tilt_link,fasteners_camera_tilt_link,fasteners_camera_tilt_link:1,m3_insert_cradle_clamp_2,0.266,hardware,estimate,"brass insert: modelled volume x 8.5 g/cm3",0.0313,57.75,-46.75,170.40
+camera_link,webcam_placeholder,webcam_placeholder:5,webcam_body_placeholder,99.225,bought,placeholder,"webcam: model not confirmed",97.7113,80.00,0.00,157.50
+camera_link,webcam_placeholder,webcam_placeholder:5,lens_placeholder,0.775,bought,placeholder,"webcam: model not confirmed",0.7634,99.00,0.00,157.50
+imu_link,magnetometer_module,magnetometer_module:4,magnetometer_spacer,1.411,printed,estimate,"PETG print: skin + 20 % infill model",1.2350,-100.00,58.00,130.00
+imu_link,magnetometer_module,magnetometer_module:4,magnetometer_module_placeholder,2.000,bought,estimate,"magnetometer breakout",0.2397,-100.00,58.00,133.80
+imu_link,fasteners_imu_link,fasteners_imu_link:1,m3x12_nylon_magnetometer_1,0.173,hardware,estimate,"nylon screw: modelled volume x 1.15 g/cm3",0.1505,-104.00,58.00,132.15
+imu_link,fasteners_imu_link,fasteners_imu_link:1,m3x12_nylon_magnetometer_2,0.173,hardware,estimate,"nylon screw: modelled volume x 1.15 g/cm3",0.1505,-96.00,58.00,132.15
