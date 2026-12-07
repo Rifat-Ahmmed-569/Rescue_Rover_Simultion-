@@ -1,0 +1,75 @@
+section,ref,item,quantity,material_or_spec,file_or_source,status,mass_each_g,mass_basis,notes
+printed,1,base plate,1,PETG,stl/chassis/base_plate.stl,print,137.0,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 20 x 4.0 mm.
+printed,2,deck post,4,PETG,stl/chassis/deck_post_x4.stl,print,5.8,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 2 x 5.7 mm.
+printed,3,front bumper,1,PETG,stl/chassis/front_bumper.stl,print,29.2,estimate: 1.2 mm skin + 20 % infill,
+printed,4,rear bumper,1,PETG,stl/chassis/rear_bumper.stl,print,30.6,estimate: 1.2 mm skin + 20 % infill,
+printed,5,rear control panel,1,PETG,stl/chassis/rear_control_panel.stl,print after measuring (see notes),36.0,estimate: 1.2 mm skin + 20 % infill,"Hole sizes are for a short-body 22 mm E-stop, 12 mm switches, a 16 mm selector and a 5 mm LED bezel, none of which has been measured. Measure the purchased controls first. Inserts per part: 2 x 5.7 mm, 2 x 4.0 mm."
+printed,6,top deck,1,PETG,stl/upper_deck/top_deck.stl,print,114.1,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 11 x 4.0 mm.
+printed,7,motor bracket,4,PETG,stl/motor_mounts/motor_bracket_x4.stl,print after measuring (see notes),13.6,estimate: 1.2 mm skin + 20 % infill,The bore is sized for a 16 mm gearbox that has not been measured. Measure the gearmotor first; the bore follows the `mot_gb_d` parameter in the Fusion design. Inserts per part: 2 x 5.7 mm.
+printed,8,wheel rim,4,PETG,stl/wheels/wheel_rim_x4.stl,print after measuring (see notes),22.0,estimate: 1.2 mm skin + 20 % infill,"The bore is cut for a 3 mm shaft with a flat at 2.5 mm, 10 mm long, none of it measured. This bore does not follow the Fusion parameters: it has to be re-cut in CAD if the shaft differs."
+printed,9,wheel tyre tpu,4,TPU 95A,stl/wheels/wheel_tyre_tpu_x4.stl,print,19.4,estimate: 1.2 mm skin + 20 % infill,
+printed,10,lidar riser,1,PETG,stl/lidar_mount/lidar_riser.stl,print,45.3,estimate: 1.2 mm skin + 20 % infill,
+printed,11,tilt cheek drive,1,PETG,stl/camera_mechanism/tilt_cheek_drive.stl,print after measuring (see notes),7.2,estimate: 1.2 mm skin + 20 % infill,Print after the webcam check: the tilt head was laid out around the placeholder webcam.
+printed,12,tilt cheek idle,1,PETG,stl/camera_mechanism/tilt_cheek_idle.stl,print after measuring (see notes),9.6,estimate: 1.2 mm skin + 20 % infill,Print after the webcam check: the tilt head was laid out around the placeholder webcam.
+printed,13,camera cradle,1,PETG,stl/camera_mechanism/camera_cradle.stl,print after measuring (see notes),37.1,estimate: 1.2 mm skin + 20 % infill,"HOLD. The pocket fits a 35 x 95 x 30 mm placeholder, not a measured webcam. The first brief names a FIFINE K420, whose maker publishes about 75 x 53 x 49 mm: that camera does not fit this pocket. The part has no feature history in Fusion and must be re-modelled for the real camera. Inserts per part: 2 x 5.7 mm."
+printed,14,camera cradle top clamp,1,PETG,stl/camera_mechanism/camera_cradle_top_clamp.stl,print after measuring (see notes),7.9,estimate: 1.2 mm skin + 20 % infill,HOLD with the cradle: sized for the placeholder webcam.
+printed,15,tilt axle spacer,1,PETG,stl/camera_mechanism/tilt_axle_spacer.stl,print,0.5,estimate: 1.2 mm skin + 20 % infill,
+printed,16,tilt axle retaining collar,1,PETG,stl/camera_mechanism/tilt_axle_retaining_collar.stl,print,0.1,estimate: 1.2 mm skin + 20 % infill,
+printed,17,camera cable anchor,1,PETG,stl/camera_mechanism/camera_cable_anchor.stl,print,1.6,estimate: 1.2 mm skin + 20 % infill,
+printed,18,electronics tray,1,PETG,stl/electronics_mounting/electronics_tray.stl,print after measuring (see notes),108.6,estimate: 1.2 mm skin + 20 % infill,Measure the Vero board first: width and thickness were taken as 100 mm and 1.6 mm. Inserts per part: 1 x 5.7 mm.
+printed,19,tray standoff,6,PETG,stl/electronics_mounting/tray_standoff_x6.stl,print,2.7,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 2 x 5.7 mm.
+printed,20,vero board front gate,1,PETG,stl/electronics_mounting/vero_board_front_gate.stl,print,1.5,estimate: 1.2 mm skin + 20 % infill,
+printed,21,pi carrier,1,PETG,stl/electronics_mounting/pi_carrier.stl,print,16.4,estimate: 1.2 mm skin + 20 % infill,
+printed,22,pi carrier guide port,1,PETG,stl/electronics_mounting/pi_carrier_guide_port.stl,print,6.6,estimate: 1.2 mm skin + 20 % infill,
+printed,23,pi carrier guide starboard,1,PETG,stl/electronics_mounting/pi_carrier_guide_starboard.stl,print,6.1,estimate: 1.2 mm skin + 20 % infill,
+printed,24,magnetometer spacer,1,PETG,stl/electronics_mounting/magnetometer_spacer.stl,print after measuring (see notes),1.4,estimate: 1.2 mm skin + 20 % infill,The 8 mm hole pitch is a placeholder: measure the magnetometer board. The two matching inserts in the top deck depend on the same number.
+printed,25,battery cassette base,1,PETG,stl/battery_compartments/battery_cassette_base.stl,print after measuring (see notes),73.8,estimate: 1.2 mm skin + 20 % infill,"Lane sizes follow the placeholder batteries (LiPo 120 x 36 x 28, power bank 146 x 68 x 25 mm)."
+printed,26,lipo sled,1,PETG,stl/battery_compartments/lipo_sled.stl,print after measuring (see notes),21.0,estimate: 1.2 mm skin + 20 % infill,Sized for a 120 x 36 x 28 mm placeholder pack. Measure the LiPo first.
+printed,27,power bank sled,1,PETG,stl/battery_compartments/power_bank_sled.stl,print after measuring (see notes),38.0,estimate: 1.2 mm skin + 20 % infill,Sized for a 146 x 68 x 25 mm placeholder. Measure the power bank first.
+printed,28,side shear panel,2,PETG,stl/brackets_and_supports/side_shear_panel_x2.stl,print,18.9,estimate: 1.2 mm skin + 20 % infill,"Inserts per part: 2 x 5.7 mm, 2 x 4.0 mm."
+printed,29,wheel fender a,2,PETG,stl/brackets_and_supports/wheel_fender_a_x2.stl,print,10.4,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 2 x 4.0 mm.
+printed,30,wheel fender b,2,PETG,stl/brackets_and_supports/wheel_fender_b_x2.stl,print,10.4,estimate: 1.2 mm skin + 20 % infill,Inserts per part: 2 x 4.0 mm.
+purchased,A,RPLIDAR A1M8 laser scanner,1,"SLAMTEC CAD model, 27 bodies",buy,manufacturer CAD,170.0,datasheet,Its USB adapter board and cable are not modelled: give them a place when wiring.
+purchased,B,USB webcam,1,"block 35 x 95 x 30 mm, lens on the front face centre",buy,PLACEHOLDER,100.0,placeholder,"Model not confirmed. The first brief names a FIFINE K420 (maker's figures: about 75 x 53 x 49 mm, 61 g), which does not match this block. Cradle, clamp and tilt clearances depend on it."
+purchased,C,MG90S micro servo with disc horn,1,"case 32.5 x 12.2 x 28.5 mm with tabs, horn dia 20 mm",buy,datasheet envelope,14.4,datasheet 13.4 g + horn 1 g estimate,Use the horn screw from the servo kit.
+purchased,D,608ZZ ball bearing 8 x 22 x 7 mm,1,8 x 22 x 7 mm,buy,standard size,12.0,datasheet,
+purchased,E,"Steel pin, dia 8 mm x 22 mm",1,dia 8 x 22 mm,buy,as modelled,8.7,estimate from volume,Idle-side tilt axle. A dowel pin or a cut length of 8 mm rod.
+purchased,F,Magnetometer breakout module,1,"board 14 x 12 x 1.6 mm, two M3 holes at 8 mm pitch",buy,PLACEHOLDER,2.0,estimate,Board and hole pitch not measured.
+purchased,G,Raspberry Pi 5,1,"fit model from the official mechanical drawing, 89 bodies",buy,official drawing,46.0,estimate,No official mass published; not weighed.
+purchased,H,Raspberry Pi Active Cooler,1,63.8 x 43.3 x 13.7 mm envelope,buy,envelope,20.0,estimate,
+purchased,J,Prototyping (Vero) board 160 x 100 mm,1,160 x 100 x 1.6 mm,buy,"size given, thickness assumed",47.4,estimate from volume,Measure width and thickness before printing the tray.
+purchased,K,STM32 Black Pill board,1,block 52.8 x 20.8 x 16 mm incl. sockets,buy,"typical size, not measured",8.0,estimate,On the Vero board.
+purchased,K,TB6612FNG motor driver breakout,2,block 20.5 x 20.5 x 13 mm,buy,"typical size, not measured",4.0,estimate,On the Vero board. Driver choice still depends on the motor stall current.
+purchased,K,"DC-DC buck converter, 10 A class",1,block 60 x 51 x 22 mm,buy,PLACEHOLDER,60.0,placeholder,On the Vero board. Module not identified.
+purchased,K,XT60 connector pair,1,block 16 x 8 x 16 mm,buy,typical size,8.0,estimate,On the Vero board.
+purchased,K,Blade (ATO) fuse holder with fuse,1,block 20 x 8 x 22 mm,buy,typical size,6.0,estimate,Fuse rating is not defined in the CAD.
+purchased,K,GY-521 (MPU6050) IMU breakout,1,board 21 x 16 x 1.6 mm,buy,typical size,3.0,estimate,On the Vero board.
+purchased,L,"Emergency-stop button, 22 mm panel hole, short body",1,block 57 x 30 x 30 mm,buy,PLACEHOLDER,35.0,estimate,At most 27 mm deep behind the panel; a standard 40-50 mm body reaches the power bank.
+purchased,L,"Latching switch, 12 mm panel hole (master)",1,block 26.5 x 15.5 x 15.5 mm,buy,PLACEHOLDER,8.0,estimate,
+purchased,L,"Push button, 12 mm panel hole (start)",1,block 26.5 x 15.5 x 15.5 mm,buy,PLACEHOLDER,8.0,estimate,
+purchased,L,"Selector switch, 16 mm panel hole (mode)",1,block 29.5 x 19 x 19 mm,buy,PLACEHOLDER,12.0,estimate,
+purchased,L,Status LED 5 mm with bezel,1,block 13 x 8 x 8 mm,buy,typical size,1.0,estimate,
+purchased,R,"LED 10 mm (2 head, 2 tail)",4,dia 10 mm in 10.2 mm holes,buy,typical size,1.5,estimate,
+purchased,R,LED 5 mm (side markers),4,dia 5 mm in 5.2 mm holes,buy,typical size,0.5,estimate,
+purchased,M,3S LiPo pack with XT60,1,block 120 x 36 x 28 mm,buy,PLACEHOLDER,185.0,placeholder,Pack not identified. Sled and cassette lane depend on it.
+purchased,N,USB power bank (for the Raspberry Pi),1,block 146 x 68 x 25 mm,buy,PLACEHOLDER,400.0,placeholder,Model not identified. Sled and cassette lane depend on it.
+purchased,P,16GA DC gearmotor with encoder,4,"gearbox dia 16 x 13, can dia 16 x 24.5, encoder dia 18 x 10, shaft dia 3 x 10 with flat at 2.5 mm",buy,PLACEHOLDER,35.0,placeholder,Not measured. Bracket bore and wheel bore depend on it.
+purchased,Q,"Non-conductive battery pad 0.5 mm, 120 x 36 mm",1,120 x 36 x 0.5 mm,buy,as modelled,0.9,estimate from volume,Under the LiPo.
+purchased,Q,"Non-conductive battery pad 0.5 mm, 146 x 68 mm",1,146 x 68 x 0.5 mm,buy,as modelled,2.0,estimate from volume,Under the power bank.
+purchased,Q,"Battery strap 10 mm wide, LiPo loop",2,loop round a 36 x 28 mm pack,buy,as modelled,1.3,estimate from volume,Hook-and-loop or webbing; type not defined in the CAD.
+purchased,Q,"Battery strap 10 mm wide, power bank loop",2,loop round a 68 x 25 mm pack,buy,as modelled,1.8,estimate from volume,Hook-and-loop or webbing; type not defined in the CAD.
+purchased,Q,Releasable front keeper for a battery sled,2,block 9.8 x 8 x 5.2 mm,buy,UNDEFINED,0.1,estimate from volume,The CAD shows only a small block at the front of each sled: choose the keeper.
+fastener,,M3 x 10 socket head cap screw,24,steel; head 5.5 x 3.0 as modelled,buy,as modelled,1.08,estimate from modelled volume,"base plate to deck posts, from below (4); top deck to deck posts, from above (4); base plate to tray standoffs, from below (6); base plate to side shear panels, from below (4); base plate to rear control panel, from below (2); Pi carrier guides to tray, nut under the tray (4)"
+fastener,,M3 x 8 socket head cap screw,34,steel; head 5.5 x 3.0 as modelled,buy,as modelled,0.97,estimate from modelled volume,"tray to standoffs (6); base plate to fenders, from below (8); top deck to side shear panels (4); top deck to rear control panel (2); bumper tongues to base plate, from below (4); tilt cheeks to top deck (4); LiDAR riser to top deck (4); cable anchor to top deck (1); front gate to tray, from the front (1)"
+fastener,,M3 x 6 socket head cap screw,16,steel; head 5.5 x 3.0 as modelled,buy,as modelled,0.87,estimate from modelled volume,"motor brackets to base plate, from below (16)"
+fastener,,M3 x 8 button head screw,2,steel; head 5.7 x 1.65 as modelled,buy,as modelled,0.75,estimate from modelled volume,cradle top clamp (2)
+fastener,,M3 x 8 grub (set) screw,12,steel; 1.5 mm hex key,buy,as modelled,0.41,estimate from modelled volume,"motor clamp, two per bracket (8); wheel hub onto the shaft flat (4)"
+fastener,,M3 x 10 thread-forming screw for plastic,2,goes into 2.8 mm printed holes,buy,as modelled,1.03,estimate from modelled volume,"Pi carrier lock, one through each guide (2)"
+fastener,,M3 x 12 nylon screw,2,"non-magnetic, next to the magnetometer",buy,as modelled,0.17,estimate from modelled volume,magnetometer and spacer to top deck (2)
+fastener,,M3 hex nut,8,5.5 across flats x 2.4 as modelled,buy,as modelled,0.31,estimate from modelled volume,"under the tray, on the Pi guide screws (4); captive in each wheel hub (4)"
+fastener,,"M3 heat-set insert, 5.7 mm long",37,brass; printed hole 4.0 mm,buy,as modelled,0.27,estimate from modelled volume,deck posts (8); tray standoffs (12); motor brackets (8); side shear panels (4); rear control panel (2); electronics tray (1); camera cradle (2)
+fastener,,"M3 heat-set insert, 4.0 mm long",45,brass; printed hole 4.0 mm,buy,as modelled,0.19,estimate from modelled volume,base plate (20); fenders a (4); fenders b (4); side shear panels (4); rear control panel (2); top deck (11)
+fastener,,M2.5 x 10 pan head screw,4,steel; threads into the A1M8 feet,buy,as modelled,0.57,estimate from modelled volume,"A1M8 feet to riser, from below (4)"
+fastener,,M2.5 x 6 pan head screw,4,steel,buy,as modelled,0.43,estimate from modelled volume,"Raspberry Pi to carrier, from below (4)"
+fastener,,M2.5 hex nut,4,5.0 across flats x 2.0 as modelled,buy,as modelled,0.22,estimate from modelled volume,on top of the Raspberry Pi board (4)
+fastener,,M2 x 6 self-tapping screw,6,pilot holes 1.5 and 1.6 mm; a servo kit supplies only some,buy,as modelled,0.18,estimate from modelled volume,servo tabs to drive cheek (2); servo horn to cradle (4)

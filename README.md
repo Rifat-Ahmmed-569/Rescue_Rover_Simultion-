@@ -1,275 +1,172 @@
-# Four-wheel skid-steer robot — ROS 2 Simulation
+# Rescue rover - manufacturing package
 
-A simulation-first engineering project for a four-wheel skid-steer rescue rover. The repository contains a CAD-derived Xacro/URDF robot model, Gazebo Sim worlds and sensors, ROS 2 control configuration, an OpenCV contour-processing node, and a browser dashboard for camera monitoring and rover control.
+Everything needed to print and assemble the mechanical parts of the 4WD rescue rover: one STL per printable part, the complete assembly as STEP and 3MF for reference, exploded views, the bill of materials, print recommendations and an assembly guide.
 
-The goal is not only to run the simulation. This repository is also a learning reference for understanding how robot geometry, physics simulation, ROS 2 nodes, sensor processing, control logic, and a web interface fit together.
+![The assembled rover](images/rover_front_right.png)
 
-<img width="2000" height="820" alt="Rescue Rover project overview" src="https://github.com/user-attachments/assets/02b004de-9d59-4c8a-893a-e3c165237ed5" />
+Exported on 2026-12-07 from the Fusion design `Rover_v2_ROS` (cloud version 1, 351 timeline features, unmodified by the export). Overall size 263 x 218 x 210 mm, estimated mass 2.60 kg.
 
-## 🎥 Project Demonstration
+## Read this first
 
-Watch the complete project demonstration on YouTube:
+1. **Nothing has been printed or sliced yet.** `print_settings.md` holds recommendations, not a tested profile.
+2. **12 of the 30 files should wait** until a purchased part has been measured (webcam, gearmotors, batteries, panel controls, magnetometer, Vero board). The list is in `print_settings.md`, section 10. The camera cradle and its clamp fit a placeholder block, not a real webcam.
+3. The design is **all metric**: M3, M2.5 and M2. The 1/8 inch screws from the first design round are not used anywhere; do not mix them in.
+4. The top deck needs a bed of at least **224 x 150 mm**.
 
-[![Rescue Rover — Project Demonstration](https://img.youtube.com/vi/LHzCNXIlVcA/maxresdefault.jpg)](https://youtu.be/LHzCNXIlVcA)
+## What is in this folder
 
-**[▶ Watch the Full Video on YouTube](https://youtu.be/LHzCNXIlVcA)**
+| Path | Content |
+|---|---|
+| `stl/` | 30 STL files (50 pieces to print), millimetres, print-oriented, in 9 folders |
+| `assembly/rescue_rover_assembly.step` | complete assembly, 81 components, 422 solids, in assembly position |
+| `assembly/rescue_rover_assembly.3mf` | complete assembly as a mesh, millimetres, 422 objects |
+| `assembly/exploded_view_front_right.png`, `assembly/exploded_view_rear_left.png` | exploded assembly reference with part numbers |
+| `BOM.csv` | every printed part, purchased part and fastener |
+| `component_dimensions.csv` | measured dimensions of every printable part |
+| `print_settings.md` | orientation, supports, material, strength, accuracy, inserts |
+| `assembly_guide.pdf` | step-by-step mechanical assembly |
+| `images/` | figures used by the guide and by these documents |
 
-This video demonstrates the project in action, showcasing its implementation, simulation environment, and engineering workflow.
+## What to print
 
-## Project status
+**Chassis** - `stl/chassis/`
 
-This is a **simulation and learning project**, not a completed autonomous rescue robot.
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 1 | `base_plate.stl` | 1 | PETG | 216.0 x 164.0 x 5.0 | Main structural plate. Posts, standoffs, motor brackets, bumpers, fenders and panels all bolt to it. |
+| 2 | `deck_post_x4.stl` | 4 | PETG | 11.0 x 11.0 x 72.0 | Four posts that carry the top deck, 72 mm long. |
+| 3 | `front_bumper.stl` | 1 | PETG | 34.0 x 140.0 x 24.0 | Front bumper and headlight carrier. Its tongue is screwed under the base plate. |
+| 4 | `rear_bumper.stl` | 1 | PETG | 26.0 x 140.0 x 24.0 | Rear bumper and tail-light carrier. Its tongue is screwed under the base plate. |
+| 5 | `rear_control_panel.stl` | 1 | PETG | 23.0 x 100.0 x 72.0 | Rear panel for the E-stop, switches, selector and status LED; also braces the rear of the deck. |
 
-| Area | Current implementation | Important boundary |
+**Upper deck** - `stl/upper_deck/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 6 | `top_deck.stl` | 1 | PETG | 224.0 x 150.0 x 5.0 | Upper deck. Carries the LiDAR riser, the camera tilt head and the magnetometer, and ties the four posts and three panels together. |
+
+**Motor mounts** - `stl/motor_mounts/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 7 | `motor_bracket_x4.stl` | 4 | PETG | 48.0 x 32.0 x 23.5 | Clamps one gearmotor by its gearbox and hangs it under the base plate. Four identical. |
+
+**Wheels** - `stl/wheels/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 8 | `wheel_rim_x4.stl` | 4 | PETG | 51.0 x 29.5 x 51.0 | One-piece wheel: hub, disc and tyre seat. Driven directly by the gearmotor's D-shaft. |
+| 9 | `wheel_tyre_tpu_x4.stl` | 4 | TPU 95A | 65.0 x 22.0 x 65.0 | Tyre, 65 mm outside diameter, 22 mm wide, stretched over the rim. |
+
+**LiDAR mount** - `stl/lidar_mount/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 10 | `lidar_riser.stl` | 1 | PETG | 86.0 x 104.0 x 28.0 | Raises the RPLIDAR A1M8 28 mm above the deck so its scan plane clears the camera head. |
+
+**Camera mechanism** - `stl/camera_mechanism/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 11 | `tilt_cheek_drive.stl` | 1 | PETG | 44.0 x 17.0 x 45.5 | Drive-side cheek of the camera tilt head; holds the MG90S servo by its two tabs. |
+| 12 | `tilt_cheek_idle.stl` | 1 | PETG | 44.0 x 20.0 x 45.5 | Idle-side cheek of the camera tilt head; holds the 608ZZ bearing. |
+| 13 | `camera_cradle.stl` | 1 | PETG | 47.5 x 117.0 x 36.8 | Tilting cradle that holds the webcam between the two cheeks. |
+| 14 | `camera_cradle_top_clamp.stl` | 1 | PETG | 18.8 x 102.5 x 4.0 | Clamp bar that holds the webcam down in the cradle. |
+| 15 | `tilt_axle_spacer.stl` | 1 | PETG | 11.0 x 8.5 x 11.0 | Spacer on the 8 mm pin between the cradle and the bearing's inner ring. |
+| 16 | `tilt_axle_retaining_collar.stl` | 1 | PETG | 11.0 x 2.0 x 11.0 | Collar on the outer end of the 8 mm pin. |
+| 17 | `camera_cable_anchor.stl` | 1 | PETG | 12.0 x 21.0 x 11.0 | Clip on the deck that anchors the webcam and servo cables behind the tilt head. |
+
+**Electronics mounting system** - `stl/electronics_mounting/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 18 | `electronics_tray.stl` | 1 | PETG | 188.0 x 160.0 x 13.5 | Insulating tray on the six standoffs. The Vero board slides in from the front; the Pi carrier guides bolt on top. |
+| 19 | `tray_standoff_x6.stl` | 6 | PETG | 10.0 x 10.0 x 36.0 | Six standoffs that carry the electronics tray, 36 mm long. |
+| 20 | `vero_board_front_gate.stl` | 1 | PETG | 16.5 x 14.0 x 11.0 | Removable stop that closes the front of the board rails. |
+| 21 | `pi_carrier.stl` | 1 | PETG | 81.0 x 128.0 x 10.4 | Sliding carrier for the Raspberry Pi 5; pulls out of the front on its two guides. |
+| 22 | `pi_carrier_guide_port.stl` | 1 | PETG | 60.0 x 11.0 x 19.0 | Left-hand guide rail for the Pi carrier, bolted to the tray. |
+| 23 | `pi_carrier_guide_starboard.stl` | 1 | PETG | 60.0 x 11.0 x 19.0 | Right-hand guide rail for the Pi carrier, bolted to the tray. |
+| 24 | `magnetometer_spacer.stl` | 1 | PETG | 16.0 x 14.0 x 6.0 | Lifts the magnetometer module 6 mm off the deck. |
+
+**Battery compartments** - `stl/battery_compartments/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 25 | `battery_cassette_base.stl` | 1 | PETG | 177.0 x 131.0 x 12.0 | Tray on the base plate with two lanes; the LiPo sled and the power-bank sled slide in it. |
+| 26 | `lipo_sled.stl` | 1 | PETG | 164.0 x 43.1 x 2.5 | Thin sled the LiPo is strapped to; slides out of the front. |
+| 27 | `power_bank_sled.stl` | 1 | PETG | 164.0 x 77.8 x 2.5 | Thin sled the USB power bank is strapped to; slides out of the front. |
+
+**Other printable brackets and supports** - `stl/brackets_and_supports/`
+
+| # | File | Qty | Material | Size as modelled X x Y x Z, mm | What it is |
+|---|---|---|---|---|---|
+| 28 | `side_shear_panel_x2.stl` | 2 | PETG | 56.0 x 19.0 x 76.0 | Side panel between base plate and deck; stops the deck posts racking. Carries two marker LEDs. |
+| 29 | `wheel_fender_a_x2.stl` | 2 | PETG | 78.2 x 39.0 x 25.5 | Fender over the front-left and rear-right wheels. |
+| 30 | `wheel_fender_b_x2.stl` | 2 | PETG | 78.2 x 39.0 x 25.5 | Fender over the front-right and rear-left wheels (mirror of fender a). |
+
+The brief also listed these groups; they have no printable part in the approved assembly:
+
+* **Drivetrain**: the drivetrain is four purchased gearmotors driving the printed wheel rims directly; its printed parts are filed under motor_mounts and wheels.
+* **Robotic arm**: the approved assembly has no robotic arm.
+* **Gripper**: the approved assembly has no gripper.
+
+## What to buy - do not print these
+
+Full list with quantities, modelled sizes and notes in `BOM.csv`. In short:
+
+* **Sensors and computer**: RPLIDAR A1M8 laser scanner; USB webcam; Magnetometer breakout module; Raspberry Pi 5; Raspberry Pi Active Cooler.
+* **Drive and tilt**: MG90S micro servo with disc horn; 608ZZ ball bearing 8 x 22 x 7 mm; Steel pin, dia 8 mm x 22 mm; 16GA DC gearmotor with encoder x4.
+* **Electronics on the Vero board**: Prototyping (Vero) board 160 x 100 mm; STM32 Black Pill board; TB6612FNG motor driver breakout x2; DC-DC buck converter, 10 A class; XT60 connector pair; Blade (ATO) fuse holder with fuse; GY-521 (MPU6050) IMU breakout.
+* **Panel controls and lights**: Emergency-stop button, 22 mm panel hole, short body; Latching switch, 12 mm panel hole (master); Push button, 12 mm panel hole (start); Selector switch, 16 mm panel hole (mode); Status LED 5 mm with bezel; LED 10 mm (2 head, 2 tail) x4; LED 5 mm (side markers) x4.
+* **Power**: 3S LiPo pack with XT60; USB power bank (for the Raspberry Pi); Non-conductive battery pad 0.5 mm, 120 x 36 mm; Non-conductive battery pad 0.5 mm, 146 x 68 mm; Battery strap 10 mm wide, LiPo loop x2; Battery strap 10 mm wide, power bank loop x2; Releasable front keeper for a battery sled x2.
+
+Fasteners (200 pieces):
+
+| Item | Qty | Where |
 |---|---|---|
-| Robot model | Xacro/URDF with CAD-derived STL visual and collision meshes | Native Fusion 360/STEP assembly files are not included |
-| Mechanical structure | Four continuous wheel joints, fixed LiDAR/IMU frames, one camera tilt joint | No pan joint, robotic arm, gripper, or separate encoder hardware |
-| Physics | Gazebo Sim worlds, wheel contact, LiDAR, camera, and IMU sensors | Several masses and sensor properties are estimates or provisional values |
-| ROS 2 control | Four velocity-commanded wheel joints and one position-commanded camera tilt joint | Diff-drive odometry is configured open-loop, not closed-loop encoder feedback |
-| Vision | OpenCV grayscale, blur, Canny edges, contours, bounding boxes, and contour count | Not victim detection, object classification, or a trained AI model |
-| Dashboard | Camera streams, status, manual drive, software emergency-stop latch, and reactive LiDAR navigation | HTTP only, no authentication; do not expose to an untrusted network |
-| Navigation | Local right-hand-rule behaviour using LiDAR sectors and odometry | No SLAM map, global planner, Nav2, or proof that a complete city route is solved |
-| Hardware | CAD references and simulation control interfaces | No STM32 firmware, serial driver, real motor interface, or validated hardware integration |
+| M3 x 10 socket head cap screw | 24 | base plate to deck posts, from below (4); top deck to deck posts, from above (4); base plate to tray standoffs, from below (6); base plate to side shear panels, from below (4); base plate to rear control panel, from below (2); Pi carrier guides to tray, nut under the tray (4) |
+| M3 x 8 socket head cap screw | 34 | tray to standoffs (6); base plate to fenders, from below (8); top deck to side shear panels (4); top deck to rear control panel (2); bumper tongues to base plate, from below (4); tilt cheeks to top deck (4); LiDAR riser to top deck (4); cable anchor to top deck (1); front gate to tray, from the front (1) |
+| M3 x 6 socket head cap screw | 16 | motor brackets to base plate, from below (16) |
+| M3 x 8 button head screw | 2 | cradle top clamp (2) |
+| M3 x 8 grub (set) screw | 12 | motor clamp, two per bracket (8); wheel hub onto the shaft flat (4) |
+| M3 x 10 thread-forming screw for plastic | 2 | Pi carrier lock, one through each guide (2) |
+| M3 x 12 nylon screw | 2 | magnetometer and spacer to top deck (2) |
+| M3 hex nut | 8 | under the tray, on the Pi guide screws (4); captive in each wheel hub (4) |
+| M3 heat-set insert, 5.7 mm long | 37 | deck posts (8); tray standoffs (12); motor brackets (8); side shear panels (4); rear control panel (2); electronics tray (1); camera cradle (2) |
+| M3 heat-set insert, 4.0 mm long | 45 | base plate (20); fenders a (4); fenders b (4); side shear panels (4); rear control panel (2); top deck (11) |
+| M2.5 x 10 pan head screw | 4 | A1M8 feet to riser, from below (4) |
+| M2.5 x 6 pan head screw | 4 | Raspberry Pi to carrier, from below (4) |
+| M2.5 hex nut | 4 | on top of the Raspberry Pi board (4) |
+| M2 x 6 self-tapping screw | 6 | servo tabs to drive cheek (2); servo horn to cradle (4) |
 
-The camera is currently enabled with **provisional** values: 640 × 480 pixels, 60° horizontal field of view, and 30 Hz. The physical camera model and actual specifications have not been confirmed. The LiDAR zero-angle orientation is also an assumption that must be checked on the real rover.
+Use brass or nylon for the two steel screws nearest the magnetometer: the rear-left deck-post top screw (M3 x 10, 6 mm from the board) and the rear-panel top-left screw (M3 x 8, 12 mm).
 
-## System architecture
+Items marked PLACEHOLDER in `BOM.csv` are modelled as blocks with assumed sizes. Buy them, measure them, and check the parts of `print_settings.md` section 10 before printing those.
 
-~~~text
-                         GAZEBO SIM
-                  city / walled / empty world
-                           |
-              +------------+-------------+
-              |                          |
-          LiDAR / IMU                 Camera
-              |                          |
-              +------ ros_gz_bridge -----+
-                           |
-                         ROS 2
-                           |
-       +-------------------+--------------------+
-       |                   |                    |
- robot_state_publisher  ros2_control       vision node
-       |              controller_manager   OpenCV / cv_bridge
-      TF                 |                    |
-                         |             /camera/image_processed
-                diff_drive_controller   /camera/detection_status
-                         |
-             /diff_drive_controller/odom
-             /diff_drive_controller/cmd_vel
-                         |
-                  dashboard ROS node
-                  /       |       \
-             camera    LiDAR     odometry
-               |         |          |
-               +---------+----------+
-                         |
-                 HTTP dashboard server
-                         |
-                Browser at localhost:8000
-~~~
+## Conventions
 
-The dashboard has two separate responsibilities:
-- The **Python ROS 2 node** subscribes to ROS topics, processes LiDAR/odometry for local navigation, and publishes velocity commands.
-- The **HTTP server and browser page** display images/status and send user commands to the Python node through HTTP endpoints.
+* **STL**: millimetres; each part lies in its recommended print orientation with the bed at Z = 0. These files are for printing, not for assembly reference.
+* **STEP**: rover coordinates, origin on the ground under the chassis centre, +X forward, +Y left, +Z up. Fusion writes centimetres as the length unit of the file; every STEP reader applies it, and the model opens at true size (263 x 218 x 210 mm). Re-imported into Fusion: 422 of 422 solids at their position, largest volume difference 0.017 %.
+* **3MF**: millimetres, one mesh object per solid. It is a viewing and measuring reference. Do not print it as one job: it contains the purchased parts and all screws.
+* The STEP and 3MF files contain SLAMTEC's CAD model of the RPLIDAR A1M8. Check SLAMTEC's terms before publishing them in a public repository.
+* **component_dimensions.csv**: `size_*` is the part as modelled, in rover axes; `print_*` is the part as it lies in its STL file; `assembly_*` is where the first instance sits in the assembly; `holes_and_bores` lists round holes as count x diameter x depth with their axis in rover axes, then partial arcs such as slot ends.
 
-See [System Architecture](docs/architecture.md) for the complete data flow and topic reference.
+## Order of work
 
-## Repository layout
+1. Buy the placeholder items and measure them; update the CAD if they differ.
+2. Print the parts that are safe now, then the rest.
+3. Press in the 82 inserts (`print_settings.md`, section 9).
+4. Assemble with `assembly_guide.pdf`.
 
-~~~text
-Rescue_Rover_Simultion-/
-├── README.md
-├── docs/                                  # Engineering textbook and learning guide
-├── archive_inspection/                    # Historical inspection material; not active workspace
-└── rescue_rover_ws/
-    ├── src/
-    │   ├── rescue_rover_description/
-    │   │   ├── config/                    # Joints, mass, sensors, controllers, bridges
-    │   │   ├── docs/                      # CAD-derived geometry and validation notes
-    │   │   ├── launch/                    # Gazebo and RViz launch files
-    │   │   ├── meshes/                    # Visual and collision STL files
-    │   │   ├── rviz/
-    │   │   ├── scripts/                   # Simulation smoke test
-    │   │   ├── urdf/                      # Main and included Xacro files
-    │   │   └── worlds/                    # city.sdf, walled.sdf, empty.sdf
-    │   ├── rescue_rover_vision/
-    │   │   ├── launch/
-    │   │   └── rescue_rover_vision/contour_processor.py
-    │   └── rescue_rover_dashboard/
-    │       ├── launch/
-    │       ├── templates/index.html
-    │       └── rescue_rover_dashboard/
-    │           ├── dashboard_node.py
-    │           └── dashboard_server.py
-    ├── build/                             # Generated colcon output; do not edit
-    └── install/                           # Generated colcon output; do not edit
-~~~
+## Checks made on this package
 
-The source of truth for the robot model is the Xacro and YAML configuration under rescue_rover_description. The checked-in rescue_rover.urdf is an expanded/generated model and should not be edited as the primary source.
+| Check | Result |
+|---|---|
+| Every intended printable body has an STL | 30 bodies, 30 files, 50 pieces; no purchased part and no fastener among them |
+| STL units and size | millimetres; largest size difference to the CAD body 0.0000 mm; largest volume difference 0.0051 % |
+| STL integrity | 30 of 30 closed with no open edge; 28 of 30 fully manifold; 2 carry knife-edge lines that exist in the CAD (print_settings.md, section 11) |
+| STEP opens | re-imported into a new Fusion document: 422 solids, all at their position, overall 263 x 218 x 210 mm |
+| STEP structure | 81 components, 114 occurrences and 379 distinct solids written; Fusion's own re-import drops the 3 components that have no geometry and renames bodies Body1, Body2, ... |
+| 3MF | unit millimeter, 422 mesh objects, 1 074 002 triangles, overall 263 x 218 x 210 mm |
 
-## Requirements
-
-The documented target environment is Ubuntu Linux, ROS 2 Jazzy, Gazebo Harmonic / Gazebo Sim 8, colcon, rosdep, and the matching ROS-Gazebo integration packages (including ros_gz_sim, ros_gz_bridge, and gz_ros2_control).
-
-The previous README records a local ROS 2 Humble build/run as well. Package availability differs by distribution. Use one ROS distribution consistently in every terminal and install matching Gazebo/control packages. This documentation update did not independently run the project in ROS 2 or Gazebo.
-
-## Build the workspace
-
-~~~bash
-git clone https://github.com/Rifat-Ahmed-569/Rescue_Rover_Simultion-.git
-cd Rescue_Rover_Simultion-/rescue_rover_ws
-sudo apt update
-sudo apt install python3-colcon-common-extensions python3-rosdep
-sudo rosdep init   # run once per computer; skip if already initialized
-rosdep update
-source /opt/ros/jazzy/setup.bash
-rosdep install --from-paths src --ignore-src -r -y
-colcon build --symlink-install
-source install/setup.bash
-~~~
-
-If rosdep reports that it has already been initialized, skip the init command. For every new terminal, source both ROS 2 and the workspace overlay:
-
-~~~bash
-source /opt/ros/jazzy/setup.bash
-source ~/path/to/Rescue_Rover_Simultion-/rescue_rover_ws/install/setup.bash
-~~~
-
-If switching ROS distributions or diagnosing stale generated output, clean and rebuild:
-
-~~~bash
-cd ~/path/to/Rescue_Rover_Simultion-/rescue_rover_ws
-rm -rf build install log
-colcon build --symlink-install
-source install/setup.bash
-~~~
-
-The repository currently contains generated build/install directories. They are not source code or portable build products. A root .gitignore should prevent new generated output from being added, but already tracked artifacts must be removed from Git separately.
-
-## Run the simulation
-
-Open separate terminals. In **each terminal**, source ROS 2 and the workspace overlay first.
-
-**Terminal 1 — Gazebo city and rover**
-
-~~~bash
-ros2 launch rescue_rover_description gazebo.launch.py
-~~~
-
-The default world is city.sdf. To use the enclosed maze world:
-
-~~~bash
-ros2 launch rescue_rover_description gazebo.launch.py \
-  world:="$(ros2 pkg prefix rescue_rover_description)/share/rescue_rover_description/worlds/walled.sdf"
-~~~
-
-For an empty physics test world:
-
-~~~bash
-ros2 launch rescue_rover_description gazebo.launch.py \
-  world:="$(ros2 pkg prefix rescue_rover_description)/share/rescue_rover_description/worlds/empty.sdf"
-~~~
-
-**Terminal 2 — OpenCV vision node**
-
-~~~bash
-ros2 launch rescue_rover_vision vision.launch.py
-~~~
-
-**Terminal 3 — Dashboard**
-
-~~~bash
-ros2 launch rescue_rover_dashboard dashboard.launch.py
-~~~
-
-Open [http://localhost:8000](http://localhost:8000).
-
-The dashboard provides raw and processed camera streams, detection status, manual controls, a software emergency-stop latch, and a Start Autonomous Solve control. The autonomous routine waits for incoming valid LiDAR data and odometry, then applies local right-hand-rule behaviour. Its requested linear speed is clamped in the node to 0.02–0.12 m/s.
-
-**Optional Terminal 4 — RViz**
-
-While Gazebo is running, open RViz with the saved configuration:
-
-~~~bash
-rviz2 -d "$(ros2 pkg prefix rescue_rover_description)/share/rescue_rover_description/rviz/rescue_rover.rviz"
-~~~
-
-The Gazebo launch process already publishes the robot TF. Avoid starting a second robot_state_publisher for the same robot.
-
-## Verify the ROS graph
-
-~~~bash
-ros2 node list
-ros2 topic list
-ros2 topic hz /scan
-ros2 topic hz /camera/image_raw
-ros2 topic hz /camera/image_processed
-ros2 topic echo /joint_states --once
-ros2 topic echo /diff_drive_controller/odom --once
-ros2 control list_controllers
-~~~
-
-Expected main topics:
-
-| Topic | Message type | Producer / purpose |
-|---|---|---|
-| /clock | rosgraph_msgs/msg/Clock | Gazebo simulation clock |
-| /scan | sensor_msgs/msg/LaserScan | Gazebo LiDAR through ros_gz_bridge |
-| /imu | sensor_msgs/msg/Imu | Gazebo IMU through ros_gz_bridge |
-| /camera/image_raw | sensor_msgs/msg/Image | Gazebo camera through ros_gz_bridge |
-| /camera/camera_info | sensor_msgs/msg/CameraInfo | Camera calibration metadata |
-| /camera/image_processed | sensor_msgs/msg/Image | OpenCV contour processor |
-| /camera/detection_status | std_msgs/msg/String | Contour count above the area threshold |
-| /joint_states | sensor_msgs/msg/JointState | Joint state broadcaster |
-| /diff_drive_controller/odom | nav_msgs/msg/Odometry | Diff-drive controller odometry |
-| /diff_drive_controller/cmd_vel | geometry_msgs/msg/TwistStamped | Velocity command input |
-
-A topic appearing in ros2 topic list does not prove messages are arriving. Use ros2 topic hz, ros2 topic echo, and the dashboard connection indicators.
-
-## Important implementation details
-
-### Robot model
-- REP-103 convention: X forward, Y left, Z up.
-- The root frame is base_footprint; base_link is 32.5 mm above it.
-- Four continuous wheel joints rotate about +Y.
-- The camera has one revolute tilt joint from -30° to +60°.
-- LiDAR and IMU are fixed links.
-- Visual meshes are detailed STL exports; collision meshes are simplified convex shapes. Wheel collision uses a cylinder for smoother physics contact.
-- CAD-derived link origins, joint origins, masses, centres of mass, and inertia values are documented under rescue_rover_description/docs.
-
-### Control
-The ros2_control configuration exposes velocity command interfaces for four wheels and a position command interface for camera tilt. The current diff_drive_controller configuration sets open_loop: true. Odometry is therefore based on commanded motion rather than closed-loop wheel encoder feedback.
-
-### Vision
-The contour processor subscribes to /camera/image_raw, converts each image to OpenCV BGR, creates a grayscale and blurred image, runs Canny edge detection, extracts external contours, filters them by area, draws rectangles, and publishes the processed image plus a detected=N status string. A contour is not a semantic object label.
-
-### Autonomous mode
-The dashboard navigation code uses LiDAR front/left/right sectors and odometry yaw/position. It prefers a right branch at a junction, continues forward when appropriate, turns left when necessary, and turns around at a dead end. It is a local reactive behaviour, not a map-building or global path-planning system.
-
-## Documentation and learning path
-
-1. [Documentation index and study order](docs/README.md)
-2. [System architecture and ROS topic flow](docs/architecture.md)
-3. [Source-code walkthrough](docs/source-code-walkthrough.md)
-4. [Rebuild the project from fundamentals](docs/rebuild-from-zero.md)
-5. [Audit findings, limitations, and validation status](docs/known-limitations.md)
-
-The CAD-derived model notes remain in rescue_rover_description/docs, including links and joints, coordinate frames, mesh inventory, sensor mounting, physical properties, assumptions, and the existing validation report.
-
-## Safety and security
-
-- This is simulation software. Do not connect the autonomous command path to a physical rover without a separate hardware safety review.
-- The dashboard binds to 0.0.0.0:8000 and has no authentication or TLS. Use it only on a trusted network. Do not port-forward it or expose it to the public internet.
-- The dashboard emergency stop is a software command latch, not a physical safety-rated emergency-stop circuit.
-- Manual command limits are not fully enforced by the current server. max_linear and max_angular are declared but are not applied in the command path. Treat manual control as experimental.
-- Verify motor polarity, wheel limits, braking, sensor orientation, and physical emergency-stop behaviour before hardware testing.
-
-## License and third-party assets
-
-No project license has been selected yet; ROS package manifests still contain placeholder maintainer and license metadata. Until a license is added and third-party mesh terms are checked, do not assume that every asset may be redistributed or reused.
-
----
-
-**Primary packages:** rescue_rover_description, rescue_rover_vision, rescue_rover_dashboard  
-**Current target:** ROS 2 Jazzy + Gazebo Harmonic
+Not done: slicing, printing, and any fit check on real hardware.
