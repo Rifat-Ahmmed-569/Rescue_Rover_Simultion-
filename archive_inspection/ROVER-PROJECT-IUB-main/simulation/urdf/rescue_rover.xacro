@@ -1,0 +1,193 @@
+<?xml version="1.0"?>
+<!--
+  rescue_rover: 4WD skid-steer rescue rover with a tilt-only camera and an RPLIDAR A1M8.
+  Source: Fusion 360 assembly "Rover_v2_ROS". REP-103: X forward, Y left, Z up; metres, kilograms, radians.
+
+  This file is the mechanical model only: links, joints, visual and collision geometry, inertia.
+  Simulation plugins are in rescue_rover.ros2_control.xacro and rescue_rover.gazebo.xacro (sim:=true).
+
+  No number is typed here.
+    frames, axes, limits          config/joints.yaml
+    mass, centre of mass, inertia config/physical_properties.yaml
+    meshes                        rescue_rover_geometry.xacro (generated from the CAD export)
+
+  Link tree
+    base_footprint
+      base_link                    fixed       chassis, deck, electronics, batteries, LiDAR riser, tilt cheeks, servo
+        front_left_wheel_link      continuous  axis 0 1 0
+        front_right_wheel_link     continuous  axis 0 1 0
+        rear_left_wheel_link       continuous  axis 0 1 0
+        rear_right_wheel_link      continuous  axis 0 1 0
+        lidar_link                 fixed       A1M8 rotation axis at scan-plane height
+        camera_tilt_link           revolute    axis 0 1 0, positive = lens down
+          camera_link              fixed       lens centre, +X out of the lens
+            camera_optical_frame   fixed       z forward, x right, y down
+        imu_link                   fixed       at the magnetometer module
+-->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="rescue_rover">
+
+  <!-- ===== arguments ===== -->
+  <xacro:arg name="sim" default="false"/>
+  <xacro:arg name="config_dir" default="$(find rescue_rover_description)/config"/>
+  <!-- 'config' = take the value from the YAML files; give a number to override it -->
+  <xacro:arg name="wheel_radius" default="config"/>
+  <xacro:arg name="wheel_width" default="config"/>
+  <xacro:arg name="track" default="config"/>
+  <xacro:arg name="lidar_yaw" default="config"/>
+
+  <!-- ===== configuration ===== -->
+  <xacro:property name="joint_config" value="${xacro.load_yaml('$(arg config_dir)/joints.yaml')}"/>
+  <xacro:property name="joints" value="${joint_config['joints']}"/>
+  <xacro:property name="physical" value="${xacro.load_yaml('$(arg config_dir)/physical_properties.yaml')['links']}"/>
+
+  <!-- wheel collision radius -->
+  <xacro:if value="${'$(arg wheel_radius)' == 'config'}">
+    <xacro:property name="wheel_radius" value="${joint_config['wheels']['radius']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg wheel_radius)' == 'config'}">
+    <xacro:property name="wheel_radius" value="$(arg wheel_radius)"/>
+  </xacro:unless>
+  <!-- wheel collision width -->
+  <xacro:if value="${'$(arg wheel_width)' == 'config'}">
+    <xacro:property name="wheel_width" value="${joint_config['wheels']['width']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg wheel_width)' == 'config'}">
+    <xacro:property name="wheel_width" value="$(arg wheel_width)"/>
+  </xacro:unless>
+  <!-- distance between left and right wheel planes -->
+  <xacro:if value="${'$(arg track)' == 'config'}">
+    <xacro:property name="track" value="${joint_config['wheels']['track']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg track)' == 'config'}">
+    <xacro:property name="track" value="$(arg track)"/>
+  </xacro:unless>
+  <!-- yaw of lidar_link about z (assumption, see config/joints.yaml) -->
+  <xacro:if value="${'$(arg lidar_yaw)' == 'config'}">
+    <xacro:property name="lidar_yaw" value="${joints['lidar_joint']['rpy'][2]}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg lidar_yaw)' == 'config'}">
+    <xacro:property name="lidar_yaw" value="$(arg lidar_yaw)"/>
+  </xacro:unless>
+  <xacro:include filename="$(find rescue_rover_description)/urdf/rescue_rover_geometry.xacro"/>
+
+  <!-- ===== helpers ===== -->
+  <xacro:macro name="origin_of" params="joint">
+    <xacro:property name="j" value="${joints[joint]}"/>
+    <origin xyz="${j['xyz'][0]} ${j['xyz'][1]} ${j['xyz'][2]}" rpy="${j['rpy'][0]} ${j['rpy'][1]} ${j['rpy'][2]}"/>
+  </xacro:macro>
+
+  <!-- yaw: the tensor and centre of mass are stored in chassis-parallel axes; a link whose frame is turned
+       about z (only lidar_link) turns its inertial frame back by the same angle -->
+  <xacro:macro name="inertial_of" params="link yaw:=0">
+    <xacro:property name="p" value="${physical[link]}"/>
+    <xacro:property name="i" value="${p['inertia']}"/>
+    <inertial>
+      <origin xyz="${round(p['com'][0] * cos(yaw) + p['com'][1] * sin(yaw), 6)} ${round(p['com'][1] * cos(yaw) - p['com'][0] * sin(yaw), 6)} ${p['com'][2]}" rpy="0 0 ${0 - yaw}"/>
+      <mass value="${p['mass']}"/>
+      <inertia ixx="${i['ixx']}" ixy="${i['ixy']}" ixz="${i['ixz']}" iyy="${i['iyy']}" iyz="${i['iyz']}" izz="${i['izz']}"/>
+    </inertial>
+  </xacro:macro>
+
+  <xacro:macro name="fixed_joint" params="name">
+    <joint name="${name}" type="fixed">
+      <parent link="${joints[name]['parent']}"/>
+      <child link="${joints[name]['child']}"/>
+      <xacro:origin_of joint="${name}"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- limits and dynamics are written only when the configuration has a value (0 = not known) -->
+  <xacro:macro name="wheel" params="prefix">
+    <xacro:property name="j" value="${joints[prefix + '_wheel_joint']}"/>
+    <link name="${prefix}_wheel_link">
+      <xacro:inertial_of link="${prefix}_wheel_link"/>
+      <xacro:call macro="geometry_${prefix}_wheel_link"/>
+      <!-- a cylinder, not a mesh: a faceted wheel does not roll smoothly in a physics engine -->
+      <collision name="${prefix}_wheel_link_collision_cylinder">
+        <origin xyz="0 0 0" rpy="${pi / 2} 0 0"/>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry>
+      </collision>
+    </link>
+    <joint name="${prefix}_wheel_joint" type="continuous">
+      <parent link="${j['parent']}"/>
+      <child link="${j['child']}"/>
+      <origin xyz="${j['xyz'][0]} ${(1 if j['xyz'][1] > 0 else -1) * track / 2.0} ${j['xyz'][2]}" rpy="${j['rpy'][0]} ${j['rpy'][1]} ${j['rpy'][2]}"/>
+      <axis xyz="${j['axis'][0]} ${j['axis'][1]} ${j['axis'][2]}"/>
+      <xacro:if value="${j['effort_limit'] > 0 and j['velocity_limit'] > 0}">
+        <limit effort="${j['effort_limit']}" velocity="${j['velocity_limit']}"/>
+      </xacro:if>
+      <xacro:if value="${j['damping'] > 0 or j['friction'] > 0}">
+        <dynamics damping="${j['damping']}" friction="${j['friction']}"/>
+      </xacro:if>
+    </joint>
+  </xacro:macro>
+
+  <!-- ===== base ===== -->
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <xacro:inertial_of link="base_link"/>
+    <xacro:geometry_base_link/>
+  </link>
+  <xacro:fixed_joint name="base_footprint_joint"/>
+
+  <!-- ===== wheels ===== -->
+  <xacro:wheel prefix="front_left"/>
+  <xacro:wheel prefix="front_right"/>
+  <xacro:wheel prefix="rear_left"/>
+  <xacro:wheel prefix="rear_right"/>
+
+  <!-- ===== LiDAR (RPLIDAR A1M8) =====
+       lidar_yaw turns the frame so that +X is the sensor's zero-degree direction. Geometry and inertia are turned
+       back, so the sensor body stays where it is in the CAD (motor pod towards the rear) whatever the yaw. -->
+  <link name="lidar_link">
+    <xacro:inertial_of link="lidar_link" yaw="${lidar_yaw}"/>
+    <xacro:geometry_lidar_link yaw="${lidar_yaw}"/>
+  </link>
+  <joint name="lidar_joint" type="fixed">
+    <parent link="${joints['lidar_joint']['parent']}"/>
+    <child link="${joints['lidar_joint']['child']}"/>
+    <origin xyz="${joints['lidar_joint']['xyz'][0]} ${joints['lidar_joint']['xyz'][1]} ${joints['lidar_joint']['xyz'][2]}" rpy="0 0 ${lidar_yaw}"/>
+  </joint>
+
+  <!-- ===== camera tilt stage ===== -->
+  <link name="camera_tilt_link">
+    <xacro:inertial_of link="camera_tilt_link"/>
+    <xacro:geometry_camera_tilt_link/>
+  </link>
+  <xacro:property name="tilt" value="${joints['camera_tilt_joint']}"/>
+  <joint name="camera_tilt_joint" type="revolute">
+    <parent link="${tilt['parent']}"/>
+    <child link="${tilt['child']}"/>
+    <xacro:origin_of joint="camera_tilt_joint"/>
+    <axis xyz="${tilt['axis'][0]} ${tilt['axis'][1]} ${tilt['axis'][2]}"/>
+    <limit lower="${tilt['lower']}" upper="${tilt['upper']}" effort="${tilt['effort_limit']}" velocity="${tilt['velocity_limit']}"/>
+    <xacro:if value="${tilt['damping'] > 0 or tilt['friction'] > 0}">
+      <dynamics damping="${tilt['damping']}" friction="${tilt['friction']}"/>
+    </xacro:if>
+  </joint>
+
+  <!-- the webcam: its collision is part of the camera head shape on camera_tilt_link -->
+  <link name="camera_link">
+    <xacro:inertial_of link="camera_link"/>
+    <xacro:geometry_camera_link/>
+  </link>
+  <xacro:fixed_joint name="camera_joint"/>
+
+  <link name="camera_optical_frame"/>
+  <xacro:fixed_joint name="camera_optical_joint"/>
+
+  <!-- ===== IMU / magnetometer ===== -->
+  <link name="imu_link">
+    <xacro:inertial_of link="imu_link"/>
+    <xacro:geometry_imu_link/>
+  </link>
+  <xacro:fixed_joint name="imu_joint"/>
+
+  <!-- ===== simulation (Gazebo Sim / ros2_control) ===== -->
+  <xacro:if value="$(arg sim)">
+    <xacro:include filename="$(find rescue_rover_description)/urdf/rescue_rover.ros2_control.xacro"/>
+    <xacro:include filename="$(find rescue_rover_description)/urdf/rescue_rover.gazebo.xacro"/>
+  </xacro:if>
+
+</robot>
