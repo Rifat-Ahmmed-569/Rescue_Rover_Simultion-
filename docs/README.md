@@ -4,7 +4,7 @@
 
 **ROS 2-Based Mobile Robot Simulation**
 ---
-![Visual meshes and collision shapes] <img width="2000" height="820" alt="image" src="https://github.com/user-attachments/assets/e3b15fb3-e017-46b8-b904-462833c6bf48" />
+ <img width="2000" height="820" alt="image" src="https://github.com/user-attachments/assets/e3b15fb3-e017-46b8-b904-462833c6bf48" />
 ---
 
 ---
