@@ -36,7 +36,3 @@ The robot is designed with a modular software architecture that connects robot m
 
 The project is structured to make each subsystem understandable and independently developable. The next stages include improving the control architecture, implementing SLAM and Nav2, and eventually integrating the software with physical hardware.
 
-**Source Code and Documentation:**  
-https://github.com/Rifat-Ahmed-569/Rescue_Rover_Simultion-
-
-#Robotics #ROS2 #Gazebo #RViz2 #OpenCV #RobotSimulation #AutonomousRobotics
