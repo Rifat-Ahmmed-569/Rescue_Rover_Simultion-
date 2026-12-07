@@ -1,0 +1,156 @@
+<?xml version="1.0"?>
+<!-- Gazebo Sim (Harmonic, gz-sim 8) only: wheel contact, sensors and the gz_ros2_control plugin.
+     Included by rescue_rover.xacro when sim:=true. No Gazebo Classic (libgazebo_ros_*) plugin is used.
+     Sensor numbers come from config/sensors.yaml, where each one is marked datasheet / specified / provisional. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:arg name="controllers_file" default="$(find rescue_rover_description)/config/controllers.yaml"/>
+  <!-- tyre friction has not been measured: 1.0 is the Gazebo default, the arguments are for skid-steer tuning -->
+  <xacro:arg name="wheel_mu1" default="1.0"/>
+  <xacro:arg name="wheel_mu2" default="1.0"/>
+  <xacro:arg name="lidar_rate" default="config"/>
+  <xacro:arg name="camera_rate" default="config"/>
+  <xacro:arg name="imu_rate" default="config"/>
+  <xacro:arg name="camera_hfov" default="config"/>
+  <xacro:arg name="camera_width" default="config"/>
+  <xacro:arg name="camera_height" default="config"/>
+
+  <xacro:property name="sensors" value="${xacro.load_yaml('$(arg config_dir)/sensors.yaml')}"/>
+  <xacro:property name="lidar" value="${sensors['lidar']}"/>
+  <xacro:property name="camera" value="${sensors['camera']}"/>
+  <xacro:property name="imu" value="${sensors['imu']}"/>
+
+  <!-- LiDAR scan rate, Hz -->
+  <xacro:if value="${'$(arg lidar_rate)' == 'config'}">
+    <xacro:property name="lidar_rate" value="${lidar['update_rate_hz']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg lidar_rate)' == 'config'}">
+    <xacro:property name="lidar_rate" value="$(arg lidar_rate)"/>
+  </xacro:unless>
+  <!-- camera frame rate, Hz -->
+  <xacro:if value="${'$(arg camera_rate)' == 'config'}">
+    <xacro:property name="camera_rate" value="${camera['update_rate_hz']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg camera_rate)' == 'config'}">
+    <xacro:property name="camera_rate" value="$(arg camera_rate)"/>
+  </xacro:unless>
+  <!-- IMU rate, Hz -->
+  <xacro:if value="${'$(arg imu_rate)' == 'config'}">
+    <xacro:property name="imu_rate" value="${imu['update_rate_hz']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg imu_rate)' == 'config'}">
+    <xacro:property name="imu_rate" value="$(arg imu_rate)"/>
+  </xacro:unless>
+  <!-- camera horizontal field of view, rad (0 = unknown) -->
+  <xacro:if value="${'$(arg camera_hfov)' == 'config'}">
+    <xacro:property name="camera_hfov" value="${camera['horizontal_fov_rad']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg camera_hfov)' == 'config'}">
+    <xacro:property name="camera_hfov" value="$(arg camera_hfov)"/>
+  </xacro:unless>
+  <!-- camera image width, px (0 = unknown) -->
+  <xacro:if value="${'$(arg camera_width)' == 'config'}">
+    <xacro:property name="camera_width" value="${camera['image_width']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg camera_width)' == 'config'}">
+    <xacro:property name="camera_width" value="$(arg camera_width)"/>
+  </xacro:unless>
+  <!-- camera image height, px (0 = unknown) -->
+  <xacro:if value="${'$(arg camera_height)' == 'config'}">
+    <xacro:property name="camera_height" value="${camera['image_height']}"/>
+  </xacro:if>
+  <xacro:unless value="${'$(arg camera_height)' == 'config'}">
+    <xacro:property name="camera_height" value="$(arg camera_height)"/>
+  </xacro:unless>
+  <!-- ===== wheel contact ===== -->
+  <xacro:macro name="wheel_contact" params="prefix">
+    <gazebo reference="${prefix}_wheel_link">
+      <mu1>1.0</mu1>
+      <mu2>1.0</mu2>
+      <kp>1000000.0</kp>
+      <kd>1.0</kd>
+      <minDepth>0.001</minDepth>
+    </gazebo>
+  </xacro:macro>
+  <xacro:wheel_contact prefix="front_left"/>
+  <xacro:wheel_contact prefix="front_right"/>
+  <xacro:wheel_contact prefix="rear_left"/>
+  <xacro:wheel_contact prefix="rear_right"/>
+
+  <!-- ===== 2D LiDAR ===== -->
+  <gazebo reference="${lidar['frame']}">
+    <sensor name="lidar" type="gpu_lidar">
+      <topic>${lidar['topic']}</topic>
+      <gz_frame_id>${lidar['frame']}</gz_frame_id>
+      <update_rate>${lidar_rate}</update_rate>
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>${lidar['samples']}</samples>
+            <resolution>1</resolution>
+            <min_angle>${lidar['min_angle_rad']}</min_angle>
+            <max_angle>${lidar['max_angle_rad']}</max_angle>
+          </horizontal>
+          <vertical>
+            <samples>1</samples>
+            <resolution>1</resolution>
+            <min_angle>0</min_angle>
+            <max_angle>0</max_angle>
+          </vertical>
+        </scan>
+        <range>
+          <min>${lidar['range_min_m']}</min>
+          <max>${lidar['range_max_m']}</max>
+        </range>
+        <xacro:if value="${lidar['noise_stddev_m'] > 0}">
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>${lidar['noise_stddev_m']}</stddev>
+          </noise>
+        </xacro:if>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- ===== camera: created only when field of view and resolution are known ===== -->
+  <xacro:if value="${camera_hfov > 0 and camera_width > 0 and camera_height > 0}">
+    <gazebo reference="${camera['frame']}">
+      <sensor name="camera" type="camera">
+        <topic>${camera['topic']}</topic>
+        <gz_frame_id>${camera['optical_frame']}</gz_frame_id>
+        <update_rate>${camera_rate}</update_rate>
+        <always_on>true</always_on>
+        <visualize>false</visualize>
+        <camera>
+          <camera_info_topic>${camera['info_topic']}</camera_info_topic>
+          <horizontal_fov>${camera_hfov}</horizontal_fov>
+          <image>
+            <width>${camera_width}</width>
+            <height>${camera_height}</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.03</near>
+            <far>50.0</far>
+          </clip>
+        </camera>
+      </sensor>
+    </gazebo>
+  </xacro:if>
+
+  <!-- ===== IMU ===== -->
+  <gazebo reference="${imu['frame']}">
+    <sensor name="imu" type="imu">
+      <topic>${imu['topic']}</topic>
+      <gz_frame_id>${imu['frame']}</gz_frame_id>
+      <update_rate>${imu_rate}</update_rate>
+      <always_on>true</always_on>
+    </sensor>
+  </gazebo>
+
+  <!-- ===== ros2_control is defined in rescue_rover.ros2_control.xacro ===== -->
+
+</robot>
