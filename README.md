@@ -1,4 +1,4 @@
-# Rescue Rover — ROS 2 Simulation
+# Four-wheel skid-steer robot — ROS 2 Simulation
 
 A simulation-first engineering project for a four-wheel skid-steer rescue rover. The repository contains a CAD-derived Xacro/URDF robot model, Gazebo Sim worlds and sensors, ROS 2 control configuration, an OpenCV contour-processing node, and a browser dashboard for camera monitoring and rover control.
 
