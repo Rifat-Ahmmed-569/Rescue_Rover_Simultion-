@@ -1,0 +1,4 @@
+source;share/rescue_rover_description/local_setup.bash
+source;share/rescue_rover_description/local_setup.dsv
+source;share/rescue_rover_description/local_setup.sh
+source;share/rescue_rover_description/local_setup.zsh

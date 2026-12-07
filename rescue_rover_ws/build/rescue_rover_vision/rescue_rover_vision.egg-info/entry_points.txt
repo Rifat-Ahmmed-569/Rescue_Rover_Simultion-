@@ -1,0 +1,3 @@
+[console_scripts]
+contour_processor = rescue_rover_vision.contour_processor:main
+

@@ -1,0 +1,3 @@
+[console_scripts]
+dashboard_node = rescue_rover_dashboard.dashboard_node:main
+
