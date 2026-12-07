@@ -6,6 +6,16 @@ The goal is not only to run the simulation. This repository is also a learning r
 
 <img width="2000" height="820" alt="Rescue Rover project overview" src="https://github.com/user-attachments/assets/02b004de-9d59-4c8a-893a-e3c165237ed5" />
 
+## 🎥 Project Demonstration
+
+Watch the complete project demonstration on YouTube:
+
+[![Rescue Rover — Project Demonstration](https://img.youtube.com/vi/LHzCNXIlVcA/maxresdefault.jpg)](https://youtu.be/LHzCNXIlVcA)
+
+**[▶ Watch the Full Video on YouTube](https://youtu.be/LHzCNXIlVcA)**
+
+This video demonstrates the project in action, showcasing its implementation, simulation environment, and engineering workflow.
+
 ## Project status
 
 This is a **simulation and learning project**, not a completed autonomous rescue robot.
