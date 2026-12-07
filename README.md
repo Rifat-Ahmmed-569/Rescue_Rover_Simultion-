@@ -2,6 +2,9 @@
 
 A simulation-first ROS 2 project for a small four-wheel rescue rover. This repository includes the rover's URDF/Xacro model and STL meshes, a Gazebo city world, a 2D LiDAR, camera/contour vision, manual controls, and a cautious autonomous right-hand maze solver.
 
+<img width="2000" height="820" alt="image" src="https://github.com/user-attachments/assets/02b004de-9d59-4c8a-893a-e3c165237ed5" />
+
+
 ## What's included
 
 - `rescue_rover_ws/src/rescue_rover_description/` — URDF/Xacro, visual and collision STL meshes, controller/sensor configuration, RViz setup, and Gazebo worlds (`city.sdf`, `walled.sdf`, and `empty.sdf`).
